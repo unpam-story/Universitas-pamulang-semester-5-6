@@ -1,0 +1,44 @@
+flowchart TD
+    %% Admin Flow
+    subgraph AdminFlow["Admin Flow"]
+        A1[Start] -->|Login| A2[Admin Login ke e-tokoKami]
+        A2 --> A3[Kelola Produk]
+        A3 -->|Upload| A4[(Database Produk)]
+    end
+
+    %% Developer Flow
+    subgraph DevFlow["Developer Flow"]
+        D1[Start] --> D2[Developer Login]
+        D2 --> D3[Deploy Code via CI/CD]
+        D3 -->|Update| D4[Utility Computing VM]
+    end
+
+    %% Customer Web App Flow
+    subgraph WebFlow["Web App Customer Flow"]
+        W1[Start] --> W2[Akses Web App]
+        W2 -->|Browse| W3[Lihat Produk]
+        W3 -->|Request| A4
+        W3 --> W4[Tambah ke Keranjang]
+        W4 --> W5[Checkout]
+        W5 --> W6[Pembayaran]
+        W6 --> W7[Proses Pesanan]
+        W7 --> W8[Selesai]
+    end
+
+    %% Mobile Client Flow
+    subgraph MobileFlow["Mobile Client Flow"]
+        M1[Start] --> M2[Open Mobile App]
+        M2 -->|Browse| M3[Lihat Produk]
+        M3 -->|Request| A4
+        M3 --> M4[Tambah ke Keranjang]
+        M4 --> M5[Checkout]
+        M5 --> M6[Pembayaran]
+        M6 --> M7[Track Order]
+        M7 --> M8[Selesai]
+    end
+
+    %% Central System
+    UC[(Utility Computing<br>VM, DB)] --- A4
+    D4 --- UC
+    UC ----> WebFlow
+    UC ----> MobileFlow

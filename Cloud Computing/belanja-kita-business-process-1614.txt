@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BusinessProcess name="BelanjaKita">
+  <Description>
+    Proses bisnis sistem e-commerce BelanjaKita berbasis utility computing yang menghubungkan administrator, developer, dan pengguna aplikasi
+  </Description>
+  
+  <Actors>
+    <Actor id="admin" name="Admin e-tokoKami">
+      <Description>Administrator yang mengelola produk dalam sistem</Description>
+      <Responsibilities>
+        <Responsibility>Kelola produk</Responsibility>
+        <Responsibility>Manajemen inventaris</Responsibility>
+        <Responsibility>Pengaturan platform</Responsibility>
+      </Responsibilities>
+    </Actor>
+    
+    <Actor id="developer" name="Developer">
+      <Description>Tim pengembang yang mengelola CI/CD dan pemeliharaan sistem</Description>
+      <Responsibilities>
+        <Responsibility>Continuous Integration</Responsibility>
+        <Responsibility>Continuous Deployment</Responsibility>
+        <Responsibility>Pengembangan fitur</Responsibility>
+        <Responsibility>Pemeliharaan sistem</Responsibility>
+      </Responsibilities>
+    </Actor>
+    
+    <Actor id="web_user" name="User Web App">
+      <Description>Pengguna web yang mengakses sistem sebagai pelanggan</Description>
+      <Responsibilities>
+        <Responsibility>Melihat produk</Responsibility>
+        <Responsibility>Melakukan pembelian</Responsibility>
+        <Responsibility>Manajemen akun</Responsibility>
+      </Responsibilities>
+    </Actor>
+    
+    <Actor id="mobile_user" name="Mobile Client">
+      <Description>Pengguna yang mengakses sistem melalui aplikasi mobile</Description>
+      <Responsibilities>
+        <Responsibility>Melihat produk</Responsibility>
+        <Responsibility>Melakukan pembelian</Responsibility>
+        <Responsibility>Manajemen akun mobile</Responsibility>
+      </Responsibilities>
+    </Actor>
+  </Actors>
+  
+  <Systems>
+    <System id="utility_computing" name="Utility Computing">
+      <Description>Infrastruktur komputasi yang menyediakan VM dan database</Description>
+      <Components>
+        <Component id="virtual_machines" name="Virtual Machines">
+          <Description>Server virtual yang menghosting aplikasi</Description>
+        </Component>
+        <Component id="database" name="Database">
+          <Description>Sistem penyimpanan data produk, pengguna, dan transaksi</Description>
+        </Component>
+      </Components>
+    </System>
+  </Systems>
+  
+  <Processes>
+    <Process id="admin_management" name="Manajemen Produk">
+      <Initiator actorRef="admin" />
+      <Target systemRef="utility_computing" />
+      <Steps>
+        <Step id="login_admin" name="Login Admin">
+          <Description>Admin login ke sistem manajemen</Description>
+        </Step>
+        <Step id="product_entry" name="Input Produk">
+          <Description>Memasukkan data produk baru atau memperbarui yang ada</Description>
+        </Step>
+        <Step id="inventory_update" name="Update Inventaris">
+          <Description>Memperbarui stok dan ketersediaan produk</Description>
+        </Step>
+        <Step id="pricing_management" name="Kelola Harga">
+          <Description>Mengatur harga dan diskon produk</Description>
+        </Step>
+      </Steps>
+    </Process>
+    
+    <Process id="development_process" name="Proses Pengembangan">
+      <Initiator actorRef="developer" />
+      <Target systemRef="utility_computing" />
+      <Steps>
+        <Step id="code_update" name="Update Kode">
+          <Description>Melakukan pembaruan kode aplikasi</Description>
+        </Step>
+        <Step id="testing" name="Pengujian">
+          <Description>Melakukan pengujian fungsi dan performa</Description>
+        </Step>
+        <Step id="deployment" name="Deployment">
+          <Description>Menerapkan pembaruan ke sistem produksi</Description>
+        </Step>
+        <Step id="monitoring" name="Monitoring">
+          <Description>Memantau kinerja sistem</Description>
+        </Step>
+      </Steps>
+    </Process>
+    
+    <Process id="customer_purchase" name="Pembelian Customer">
+      <Initiator actorRef="web_user" />
+      <Target systemRef="utility_computing" />
+      <Steps>
+        <Step id="browse_products" name="Menjelajahi Produk">
+          <Description>Pengguna melihat katalog produk</Description>
+        </Step>
+        <Step id="add_to_cart" name="Tambah ke Keranjang">
+          <Description>Menambahkan produk ke keranjang belanja</Description>
+        </Step>
+        <Step id="checkout" name="Checkout">
+          <Description>Menyelesaikan transaksi pembelian</Description>
+        </Step>
+        <Step id="payment" name="Pembayaran">
+          <Description>Memproses pembayaran transaksi</Description>
+        </Step>
+        <Step id="order_confirmation" name="Konfirmasi Pesanan">
+          <Description>Mengonfirmasi pesanan ke pelanggan</Description>
+        </Step>
+      </Steps>
+    </Process>
+    
+    <Process id="mobile_access" name="Akses Mobile">
+      <Initiator actorRef="mobile_user" />
+      <Target systemRef="utility_computing" />
+      <Steps>
+        <Step id="mobile_login" name="Login Mobile">
+          <Description>Pengguna login melalui aplikasi mobile</Description>
+        </Step>
+        <Step id="mobile_browse" name="Jelajah Produk Mobile">
+          <Description>Menjelajahi produk melalui antarmuka mobile</Description>
+        </Step>
+        <Step id="mobile_purchase" name="Pembelian Mobile">
+          <Description>Melakukan pembelian melalui aplikasi mobile</Description>
+        </Step>
+        <Step id="track_order" name="Lacak Pesanan">
+          <Description>Pelacakan status pesanan dari aplikasi mobile</Description>
+        </Step>
+      </Steps>
+    </Process>
+  </Processes>
+  
+  <DataFlows>
+    <DataFlow id="admin_to_system" name="Admin ke Sistem">
+      <Source actorRef="admin" />
+      <Target systemRef="utility_computing" />
+      <DataElements>
+        <DataElement>Informasi produk</DataElement>
+        <DataElement>Data harga</DataElement>
+        <DataElement>Status inventaris</DataElement>
+      </DataElements>
+    </DataFlow>
+    
+    <DataFlow id="developer_to_system" name="Developer ke Sistem">
+      <Source actorRef="developer" />
+      <Target systemRef="utility_computing" />
+      <DataElements>
+        <DataElement>Kode aplikasi</DataElement>
+        <DataElement>Konfigurasi sistem</DataElement>
+        <DataElement>Data deployment</DataElement>
+      </DataElements>
+    </DataFlow>
+    
+    <DataFlow id="system_to_web" name="Sistem ke Web">
+      <Source systemRef="utility_computing" />
+      <Target actorRef="web_user" />
+      <DataElements>
+        <DataElement>Katalog produk</DataElement>
+        <DataElement>Informasi harga</DataElement>
+        <DataElement>Status pesanan</DataElement>
+      </DataElements>
+    </DataFlow>
+    
+    <DataFlow id="system_to_mobile" name="Sistem ke Mobile">
+      <Source systemRef="utility_computing" />
+      <Target actorRef="mobile_user" />
+      <DataElements>
+        <DataElement>Katalog produk mobile</DataElement>
+        <DataElement>Informasi harga</DataElement>
+        <DataElement>Notifikasi status pesanan</DataElement>
+      </DataElements>
+    </DataFlow>
+    
+    <DataFlow id="web_to_system" name="Web ke Sistem">
+      <Source actorRef="web_user" />
+      <Target systemRef="utility_computing" />
+      <DataElements>
+        <DataElement>Data pembelian</DataElement>
+        <DataElement>Informasi pembayaran</DataElement>
+        <DataElement>Data akun pengguna</DataElement>
+      </DataElements>
+    </DataFlow>
+    
+    <DataFlow id="mobile_to_system" name="Mobile ke Sistem">
+      <Source actorRef="mobile_user" />
+      <Target systemRef="utility_computing" />
+      <DataElements>
+        <DataElement>Data pembelian mobile</DataElement>
+        <DataElement>Informasi pembayaran mobile</DataElement>
+        <DataElement>Data lokasi pengiriman</DataElement>
+      </DataElements>
+    </DataFlow>
+  </DataFlows>
+</BusinessProcess>

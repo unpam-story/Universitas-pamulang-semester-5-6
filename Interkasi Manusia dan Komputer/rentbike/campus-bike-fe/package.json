@@ -1,0 +1,40 @@
+{
+  "name": "unpam-bike",
+  "version": "1.0.0",
+  "description": "Unpam Bike - Management System",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@solid-primitives/storage": "^4.2.1",
+    "@solidjs/router": "^0.15.1",
+    "ag-grid-community": "^30.0.3",
+    "ag-grid-enterprise": "^30.0.3",
+    "ag-grid-solid": "^30.0.3",
+    "flowbite": "^2.2.1",
+    "lucide-solid": "^0.294.0", 
+    "solid-js": "^1.9.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.16",
+    "typescript": "~5.6.2",
+    "vite": "^6.0.1",
+    "vite-plugin-solid": "^2.11.0"
+  },
+  "keywords": [
+    "solidjs",
+    "unpam-bike",
+    "asset-management",
+    "bike-management",
+    "bike-sharing"
+  ],
+  "author": "UNPAM Bike Team",
+  "license": "MIT"
+}

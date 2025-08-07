@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2025-05-28T00:00:00.000Z" agent="Claude" etag="xxx" version="21.0.0" type="device">
+  <diagram id="DataMiningTechniques" name="4 Teknik Data Mining">
+    <mxGraphModel dx="1422" dy="762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        
+        <!-- Judul Utama -->
+        <mxCell id="title" value="4 TEKNIK DATA MINING YANG MUDAH DIPAHAMI" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="350" y="40" width="460" height="60" as="geometry"/>
+        </mxCell>
+        
+        <!-- Klasifikasi -->
+        <mxCell id="klasifikasi" value="1. KLASIFIKASI&lt;br&gt;(Mengelompokkan)" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;fillColor=#D5E8D4;strokeColor=#82B366;" vertex="1" parent="1">
+          <mxGeometry x="80" y="150" width="200" height="80" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="klasifikasi_contoh" value="Contoh:&lt;br&gt;Email spam atau bukan?" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;fillColor=#FFF2CC;strokeColor=#D6B656;" vertex="1" parent="1">
+          <mxGeometry x="80" y="250" width="200" height="50" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="klasifikasi_keputusan" value="Keputusan:&lt;br&gt;Blokir email atau masukkan inbox" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;fillColor=#FFE6CC;strokeColor=#D79B00;" vertex="1" parent="1">
+          <mxGeometry x="80" y="320" width="200" height="50" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="klasifikasi_manfaat" value="Manfaat:&lt;br&gt;Otomatis filter email" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;fillColor=#F8CECC;strokeColor=#B85450;" vertex="1" parent="1">
+          <mxGeometry x="80" y="390" width="200" height="50" as="geometry"/>
+        </mxCell>
+        
+        <!-- Prediksi -->
+        <mxCell id="prediksi" value="2. PREDIKSI&lt;br&gt;(Meramal)" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;fillColor=#D5E8D4;strokeColor=#82B366;" vertex="1" parent="1">
+          <mxGeometry x="320" y="150" width="200" height="80" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="prediksi_contoh" value="Contoh:&lt;br&gt;Penjualan bulan depan berapa?" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;fillColor=#FFF2CC;strokeColor=#D6B656;" vertex="1" parent="1">
+          <mxGeometry x="320" y="250" width="200" height="50" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="prediksi_keputusan" value="Keputusan:&lt;br&gt;Stok barang yang harus disiapkan" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;fillColor=#FFE6CC;strokeColor=#D79B00;" vertex="1" parent="1">
+          <mxGeometry x="320" y="320" width="200" height="50" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="prediksi_manfaat" value="Manfaat:&lt;br&gt;Tidak kehabisan atau kelebihan stok" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;fillColor=#F8CECC;strokeColor=#B85450;" vertex="1" parent="1">
+          <mxGeometry x="320" y="390" width="200" height="50" as="geometry"/>
+        </mxCell>
+        
+        <!-- Clustering -->
+        <mxCell id="clustering" value="3. CLUSTERING&lt;br&gt;(Pengelompokan)" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;fillColor=#D5E8D4;strokeColor=#82B366;" vertex="1" parent="1">
+          <mxGeometry x="560" y="150" width="200" height="80" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="clustering_contoh" value="Contoh:&lt;br&gt;Pelanggan tipe apa saja?" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;fillColor=#FFF2CC;strokeColor=#D6B656;" vertex="1" parent="1">
+          <mxGeometry x="560" y="250" width="200" height="50" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="clustering_keputusan" value="Keputusan:&lt;br&gt;Strategi marketing untuk setiap tipe" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;fillColor=#FFE6CC;strokeColor=#D79B00;" vertex="1" parent="1">
+          <mxGeometry x="560" y="320" width="200" height="50" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="clustering_manfaat" value="Manfaat:&lt;br&gt;Marketing lebih tepat sasaran" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;fillColor=#F8CECC;strokeColor=#B85450;" vertex="1" parent="1">
+          <mxGeometry x="560" y="390" width="200" height="50" as="geometry"/>
+        </mxCell>
+        
+        <!-- Asosiasi -->
+        <mxCell id="asosiasi" value="4. ASOSIASI&lt;br&gt;(Hubungan)" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;fillColor=#D5E8D4;strokeColor=#82B366;" vertex="1" parent="1">
+          <mxGeometry x="800" y="150" width="200" height="80" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="asosiasi_contoh" value="Contoh:&lt;br&gt;Yang beli A biasanya beli B" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;fillColor=#FFF2CC;strokeColor=#D6B656;" vertex="1" parent="1">
+          <mxGeometry x="800" y="250" width="200" height="50" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="asosiasi_keputusan" value="Keputusan:&lt;br&gt;Letakkan A dan B berdekatan" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;fillColor=#FFE6CC;strokeColor=#D79B00;" vertex="1" parent="1">
+          <mxGeometry x="800" y="320" width="200" height="50" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="asosiasi_manfaat" value="Manfaat:&lt;br&gt;Penjualan meningkat" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;fillColor=#F8CECC;strokeColor=#B85450;" vertex="1" parent="1">
+          <mxGeometry x="800" y="390" width="200" height="50" as="geometry"/>
+        </mxCell>
+        
+        <!-- Arrows dari judul ke setiap teknik -->
+        <mxCell id="arrow1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="title" target="klasifikasi">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="arrow2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.4;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="title" target="prediksi">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="arrow3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.6;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="title" target="clustering">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="arrow4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="title" target="asosiasi">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <!-- Arrows vertikal untuk setiap kolom -->
+        <mxCell id="arrow_k1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="klasifikasi" target="klasifikasi_contoh">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="arrow_k2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="klasifikasi_contoh" target="klasifikasi_keputusan">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="arrow_k3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="klasifikasi_keputusan" target="klasifikasi_manfaat">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="arrow_p1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="prediksi" target="prediksi_contoh">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="arrow_p2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="prediksi_contoh" target="prediksi_keputusan">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="arrow_p3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="prediksi_keputusan" target="prediksi_manfaat">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="arrow_c1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="clustering" target="clustering_contoh">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="arrow_c2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="clustering_contoh" target="clustering_keputusan">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="arrow_c3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="clustering_keputusan" target="clustering_manfaat">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="arrow_a1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="asosiasi" target="asosiasi_contoh">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="arrow_a2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="asosiasi_contoh" target="asosiasi_keputusan">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="arrow_a3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="asosiasi_keputusan" target="asosiasi_manfaat">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

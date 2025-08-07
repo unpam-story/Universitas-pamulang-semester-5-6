@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.2.15 Chrome/134.0.6998.205 Electron/35.2.1 Safari/537.36" version="26.2.15">
+  <diagram name="Mobile Client Flow" id="3JEjplLoNjChRCyRA9m6">
+    <mxGraphModel dx="1090" dy="825" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Start Node -->
+        <mxCell id="start_mobile" value="Start" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#9C27B0;strokeColor=#9C27B0;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="100" y="20" width="80" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- Open App -->
+        <mxCell id="open_app" value="Buka Aplikasi Mobile" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#29B6F6;strokeColor=#29B6F6;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="90" y="120" width="120" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Authentication Decision -->
+        <mxCell id="auth_decision" value="Sudah Login?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FF9800;strokeColor=#FF9800;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="90" y="200" width="100" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Login Action -->
+        <mxCell id="mobile_login" value="Mobile Login" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#29B6F6;strokeColor=#29B6F6;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="90" y="280" width="120" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- View Products -->
+        <mxCell id="mobile_view" value="Lihat Produk" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#29B6F6;strokeColor=#29B6F6;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="90" y="360" width="120" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Utility Computing Integration -->
+        <mxCell id="uc_vm" value="Utility Computing VM" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4CAF50;strokeColor=#4CAF50;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="300" y="300" width="120" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- API Gateway -->
+        <mxCell id="api_gateway" value="API Gateway" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F44336;strokeColor=#F44336;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="300" y="400" width="120" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Database -->
+        <mxCell id="mobile_db" value="Database Produk" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#4CAF50;strokeColor=#4CAF50;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="300" y="200" width="70" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- Connectors -->
+        <mxCell id="start_to_open" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="start_mobile" target="open_app" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="open_to_auth" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="open_app" target="auth_decision" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Authentication Flow -->
+        <mxCell id="no_auth" value="Belum" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="90" y="250" width="40" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="auth_to_login" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="auth_decision" target="mobile_login" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="yes_auth" value="Sudah" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="190" y="230" width="40" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="auth_to_view" value="" style="endArrow=classic;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="auth_decision" target="mobile_view" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="login_to_view" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="mobile_login" target="mobile_view" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Utility Computing Connections -->
+        <mxCell id="view_to_uc" value="API Request" style="endArrow=classic;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="mobile_view" target="uc_vm" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc_to_gateway" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="uc_vm" target="api_gateway" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="gateway_to_db" value="Query" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" parent="1" source="api_gateway" target="mobile_db" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="db_to_uc" value="Response" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="mobile_db" target="uc_vm" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc_to_view" value="Data" style="endArrow=classic;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="uc_vm" target="mobile_view" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <!-- Add to Cart Decision -->
+        <mxCell id="mobile_cart_decision" value="Tambah ke Keranjang?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FF9800;strokeColor=#FF9800;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="90" y="440" width="100" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Add to Cart Action -->
+        <mxCell id="mobile_add_cart" value="Tambah ke Keranjang" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#29B6F6;strokeColor=#29B6F6;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="90" y="520" width="120" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Checkout Decision -->
+        <mxCell id="mobile_checkout_decision" value="Checkout?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FF9800;strokeColor=#FF9800;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="90" y="600" width="100" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Checkout Process -->
+        <mxCell id="mobile_checkout" value="Checkout" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#29B6F6;strokeColor=#29B6F6;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="90" y="680" width="120" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Payment Gateway Integration -->
+        <mxCell id="payment_gateway" value="Payment Gateway" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F44336;strokeColor=#F44336;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="300" y="680" width="120" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Order Confirmation -->
+        <mxCell id="order_confirm" value="Konfirmasi Pesanan" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#29B6F6;strokeColor=#29B6F6;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="90" y="760" width="120" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- End Node -->
+        <mxCell id="end_mobile" value="Selesai" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#9C27B0;strokeColor=#9C27B0;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="100" y="840" width="80" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- CONNECTORS FOR NEW ELEMENTS -->
+
+        <!-- From View Products to Cart Decision -->
+        <mxCell id="view_to_cart_decision" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="mobile_view" target="mobile_cart_decision" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Cart Decision Paths -->
+        <mxCell id="no_cart" value="Tidak" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="50" y="470" width="40" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="cart_decision_to_view" value="" style="endArrow=classic;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="mobile_cart_decision" target="mobile_view" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="yes_cart" value="Ya" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="140" y="470" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="cart_decision_to_add" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="mobile_cart_decision" target="mobile_add_cart" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- From Add Cart to Checkout Decision -->
+        <mxCell id="add_to_checkout_decision" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="mobile_add_cart" target="mobile_checkout_decision" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Checkout Decision Paths -->
+        <mxCell id="no_checkout_mobile" value="Tidak" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="50" y="630" width="40" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="checkout_decision_to_view" value="" style="endArrow=classic;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="mobile_checkout_decision" target="mobile_view" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="yes_checkout_mobile" value="Ya" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="140" y="630" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="checkout_decision_to_process" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="mobile_checkout_decision" target="mobile_checkout" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Checkout to Payment Gateway -->
+        <mxCell id="checkout_to_payment" value="Process Payment" style="endArrow=classic;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="mobile_checkout" target="payment_gateway" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Payment Gateway to UC VM -->
+        <mxCell id="payment_to_uc" value="Verify" style="endArrow=classic;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="payment_gateway" target="uc_vm" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC to Order Confirmation -->
+        <mxCell id="uc_to_confirm" value="Confirm" style="endArrow=classic;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="uc_vm" target="order_confirm" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Order Confirmation to End -->
+        <mxCell id="confirm_to_end" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="order_confirm" target="end_mobile" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

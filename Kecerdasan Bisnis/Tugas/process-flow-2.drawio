@@ -1,0 +1,43 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/27.0.2 Chrome/134.0.6998.205 Electron/35.3.0 Safari/537.36" version="27.0.2">
+  <diagram name="Flow Process Data Mining" id="vmrYgRX-M2uMS6wzTWvQ">
+    <mxGraphModel dx="1090" dy="825" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="B8BqpGZc768bMcDRwl7y-11" value="1. KUMPULKAN" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;fillColor=#60A917;strokeColor=#2D7600;fontColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="120" y="180" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="B8BqpGZc768bMcDRwl7y-13" value="2. ANALISIS" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;fillColor=#FA6800;strokeColor=#C73500;fontColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="340" y="180" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="B8BqpGZc768bMcDRwl7y-15" value="3. TEMUKAN POLA" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;fillColor=#A50040;strokeColor=#6F0000;fontColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="560" y="180" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="B8BqpGZc768bMcDRwl7y-17" value="4. PUTUSKAN" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;fillColor=#7030A0;strokeColor=#430057;fontColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="780" y="180" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="B8BqpGZc768bMcDRwl7y-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=3;fillColor=#60A917;strokeColor=#2D7600;" edge="1" parent="1" source="B8BqpGZc768bMcDRwl7y-11" target="B8BqpGZc768bMcDRwl7y-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B8BqpGZc768bMcDRwl7y-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=3;fillColor=#FA6800;strokeColor=#C73500;" edge="1" parent="1" source="B8BqpGZc768bMcDRwl7y-13" target="B8BqpGZc768bMcDRwl7y-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B8BqpGZc768bMcDRwl7y-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=3;fillColor=#A50040;strokeColor=#6F0000;" edge="1" parent="1" source="B8BqpGZc768bMcDRwl7y-15" target="B8BqpGZc768bMcDRwl7y-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B8BqpGZc768bMcDRwl7y-30" value="📊" style="ellipse;whiteSpace=wrap;html=1;fontSize=24;fillColor=#FFFFFF;strokeColor=#60A917;" vertex="1" parent="1">
+          <mxGeometry x="90" y="150" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="B8BqpGZc768bMcDRwl7y-31" value="🔍" style="ellipse;whiteSpace=wrap;html=1;fontSize=24;fillColor=#FFFFFF;strokeColor=#FA6800;" vertex="1" parent="1">
+          <mxGeometry x="310" y="150" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="B8BqpGZc768bMcDRwl7y-32" value="🧠" style="ellipse;whiteSpace=wrap;html=1;fontSize=24;fillColor=#FFFFFF;strokeColor=#A50040;" vertex="1" parent="1">
+          <mxGeometry x="530" y="150" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="B8BqpGZc768bMcDRwl7y-33" value="⚡" style="ellipse;whiteSpace=wrap;html=1;fontSize=24;fillColor=#FFFFFF;strokeColor=#7030A0;" vertex="1" parent="1">
+          <mxGeometry x="750" y="150" width="40" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

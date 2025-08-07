@@ -1,0 +1,5 @@
+Analisis Potensi Fraud dalam Proyek Provisioning Jaringan di PT TMAS: Studi Kasus Tagihan Fiktif dan Manipulasi Dokumen
+
+Teknik Pengumpulan Data Kuantitatif
+- membuat kuesioner dengan target responden supervisor
+- Menganalisa data tiket pengaduan

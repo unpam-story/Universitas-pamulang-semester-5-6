@@ -1,0 +1,93 @@
+<mxfile host="Electron" modified="2025-04-24T10:30:00.000Z" agent="5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/14.6.13 Chrome/89.0.4389.128 Electron/12.0.7 Safari/537.36" etag="your-etag" version="14.6.13" type="device">
+  <diagram id="BelanjaKita_Business_Process" name="BelanjaKita Business Process">
+    <mxGraphModel dx="1422" dy="825" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- Admin Flow -->
+        <mxCell id="AdminTitle" value="Admin Flow" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="125" y="40" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="StartAdmin" value="Start" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#9C27B0;strokeColor=#9C27B0;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="160" y="80" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="AdminLogin" value="Admin Login ke e-tokoKami" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#29B6F6;strokeColor=#29B6F6;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="140" y="200" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ManageProducts" value="Kelola Produk" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#29B6F6;strokeColor=#29B6F6;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="140" y="300" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ProductDB" value="Database Produk" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#4CAF50;strokeColor=#4CAF50;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="165" y="400" width="70" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Start-AdminLogin" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="StartAdmin" target="AdminLogin">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="430" as="sourcePoint" />
+            <mxPoint x="450" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AdminLogin-ManageProducts" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="AdminLogin" target="ManageProducts">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="430" as="sourcePoint" />
+            <mxPoint x="450" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ManageProducts-ProductDB" value="Upload" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="ManageProducts" target="ProductDB">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="430" as="sourcePoint" />
+            <mxPoint x="450" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Customer Flow -->
+        <mxCell id="CustomerTitle" value="Customer Flow" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="370" y="40" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="StartCustomer" value="Start" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#9C27B0;strokeColor=#9C27B0;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="405" y="80" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="BrowseProducts" value="Browse Produk" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#29B6F6;strokeColor=#29B6F6;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="385" y="200" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="AddToCart" value="Tambah ke Keranjang" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#29B6F6;strokeColor=#29B6F6;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="385" y="300" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Checkout" value="Checkout" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#29B6F6;strokeColor=#29B6F6;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="385" y="400" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Payment" value="Pembayaran" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#29B6F6;strokeColor=#29B6F6;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="385" y="500" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OrderProcess" value="Proses Pesanan" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#29B6F6;strokeColor=#29B6F6;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="385" y="600" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Delivery" value="Pengiriman" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#29B6F6;strokeColor=#29B6F6;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="385" y="700" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Completed" value="Selesai" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#9C27B0;strokeColor=#9C27B0;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="405" y="800" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="StartCustomer-BrowseProducts" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="StartCustomer" target="BrowseProducts">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="430" as="sourcePoint" />
+            <mxPoint x="450" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BrowseProducts-ProductDB" value="View" style="endArrow=classic;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="BrowseProducts" target="ProductDB">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="430" as="sourcePoint" />
+            <mxPoint x="450" y="380" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="320" y="230" />
+              <mxPoint x="320" y="440" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BrowseProducts-AddToCart" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="BrowseProducts" target="AddToCart">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="430" as="sourcePoint" />
+            <mxPoint x="450" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AddToCart-Checkout" value="" style

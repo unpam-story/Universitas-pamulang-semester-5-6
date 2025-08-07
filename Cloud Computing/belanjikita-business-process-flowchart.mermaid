@@ -1,0 +1,30 @@
+flowchart TD
+    Start([Start]) --> AdminLogin[Admin Login ke e-tokoKami]
+    AdminLogin --> ManageProducts[Kelola Produk]
+    ManageProducts --> |Upload| ProductDB[(Database Produk)]
+    
+    CustomerStart([Customer Start]) --> BrowseProducts[Browse Produk]
+    BrowseProducts --> |View| ProductDB
+    BrowseProducts --> AddToCart[Tambah ke Keranjang]
+    AddToCart --> Checkout[Checkout]
+    Checkout --> Payment[Pembayaran]
+    Payment --> |Verifikasi| OrderProcess[Proses Pesanan]
+    OrderProcess --> Delivery[Pengiriman]
+    Delivery --> Completed([Selesai])
+    
+    DevStart([Developer Start]) --> CodeDev[Pengembangan Kode]
+    CodeDev --> |Push| GitRepo[(Code Repository)]
+    GitRepo --> |Trigger| CICD[CI/CD Pipeline]
+    CICD --> |Test| TestEnv[Test Environment]
+    TestEnv --> |Deploy| ProductionEnv[Lingkungan Produksi]
+    ProductionEnv --> SystemUpdate[System Update]
+    
+    %% Styles
+    classDef process fill:#29B6F6,stroke:#29B6F6,color:white
+    classDef decision fill:#FFA726,stroke:#FFA726,color:white
+    classDef data fill:#4CAF50,stroke:#4CAF50,color:white
+    classDef terminal fill:#9C27B0,stroke:#9C27B0,color:white
+    
+    class BrowseProducts,ManageProducts,AddToCart,Checkout,Payment,OrderProcess,Delivery,CodeDev,CICD,TestEnv,ProductionEnv,SystemUpdate process
+    class AdminLogin,CustomerStart,DevStart,Start,Completed terminal
+    class ProductDB,GitRepo data

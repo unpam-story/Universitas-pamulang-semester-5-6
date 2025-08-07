@@ -1,0 +1,296 @@
+.emergency-table {
+  @apply w-full;
+}
+
+/* Emergency mobile card styles */
+.emergency-mobile-card {
+  @apply transition-all duration-300;
+  background: linear-gradient(145deg, #ffffff 0%, #fef2f2 100%);
+  border-left: 4px solid transparent;
+  border-image: linear-gradient(45deg, #ef4444, #dc2626, #b91c1c) 1;
+}
+
+.emergency-mobile-card:hover {
+  @apply shadow-xl;
+  transform: translateY(-4px) scale(1.02);
+  border-left-color: #dc2626;
+  box-shadow: 0 20px 25px -5px rgba(239, 68, 68, 0.1), 0 10px 10px -5px rgba(239, 68, 68, 0.04);
+}
+
+/* Islamic pattern decorations for emergency */
+.emergency-mobile-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 80px;
+  height: 80px;
+  opacity: 0.03;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M20 0L40 20L20 40L0 20Z' fill='%23EF4444'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-size: contain;
+  pointer-events: none;
+}
+
+/* Emergency specific table styles */
+.emergency-table table {
+  @apply w-full table-auto;
+}
+
+.emergency-table th {
+  @apply bg-gradient-to-r from-red-50 to-orange-50 text-gray-700 font-semibold;
+  position: relative;
+}
+
+.emergency-table th::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #ef4444, #dc2626, #b91c1c);
+  opacity: 0.2;
+}
+
+.emergency-table tbody tr {
+  @apply transition-all duration-200;
+  border-bottom: 1px solid rgba(239, 68, 68, 0.1);
+}
+
+.emergency-table tbody tr:hover {
+  @apply bg-gradient-to-r from-red-50/30 via-orange-50/20 to-red-50/30;
+  box-shadow: 0 2px 4px rgba(239, 68, 68, 0.1);
+}
+
+/* Severity badges */
+.severity-critical {
+  @apply bg-red-200 text-red-800 border-red-300;
+  box-shadow: 0 0 0 1px rgba(239, 68, 68, 0.1);
+}
+
+.severity-high {
+  @apply bg-red-100 text-red-700 border-red-200;
+}
+
+.severity-medium {
+  @apply bg-amber-100 text-amber-700 border-amber-200;
+}
+
+.severity-low {
+  @apply bg-green-100 text-green-700 border-green-200;
+}
+
+/* Status badges */
+.status-active {
+  @apply bg-red-100 text-red-700 border-red-200;
+  animation: pulse 2s infinite;
+}
+
+.status-responding {
+  @apply bg-amber-100 text-amber-700 border-amber-200;
+}
+
+.status-resolved {
+  @apply bg-green-100 text-green-700 border-green-200;
+}
+
+.status-escalated {
+  @apply bg-purple-100 text-purple-700 border-purple-200;
+}
+
+/* Emergency action buttons */
+.emergency-action-button {
+  @apply transition-all duration-200 p-2 rounded-lg;
+}
+
+.emergency-action-button:hover {
+  @apply shadow-md transform scale-105;
+}
+
+.emergency-action-view {
+  @apply text-blue-600 hover:bg-blue-50 hover:text-blue-700;
+}
+
+.emergency-action-respond {
+  @apply text-emerald-600 hover:bg-emerald-50 hover:text-emerald-700;
+}
+
+.emergency-action-escalate {
+  @apply text-red-600 hover:bg-red-50 hover:text-red-700;
+}
+
+/* Contact availability indicator */
+.contact-available {
+  @apply bg-green-100 text-green-700;
+  position: relative;
+}
+
+.contact-available::before {
+  content: '';
+  position: absolute;
+  left: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 6px;
+  height: 6px;
+  background: #10b981;
+  border-radius: 50%;
+  animation: pulse 2s infinite;
+}
+
+.contact-unavailable {
+  @apply bg-red-100 text-red-700;
+}
+
+/* Emergency filter controls */
+.emergency-filter {
+  @apply transition-all duration-200 border-2;
+  border-color: rgba(239, 68, 68, 0.2);
+}
+
+.emergency-filter:focus {
+  @apply ring-2 ring-red-500 ring-opacity-50 border-red-500;
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+}
+
+/* Emergency priority indicators */
+.priority-critical {
+  background: linear-gradient(45deg, #dc2626, #b91c1c);
+  animation: critical-pulse 1s infinite;
+}
+
+.priority-high {
+  background: linear-gradient(45deg, #ef4444, #dc2626);
+}
+
+.priority-medium {
+  background: linear-gradient(45deg, #f59e0b, #d97706);
+}
+
+.priority-low {
+  background: linear-gradient(45deg, #10b981, #059669);
+}
+
+@keyframes critical-pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+/* Response time indicators */
+.response-fast {
+  @apply text-green-600 bg-green-100;
+}
+
+.response-normal {
+  @apply text-amber-600 bg-amber-100;
+}
+
+.response-slow {
+  @apply text-red-600 bg-red-100;
+}
+
+/* Emergency stats cards */
+.emergency-stat-card {
+  @apply bg-white rounded-2xl p-6 shadow-lg border border-red-200 hover:shadow-xl transition-all duration-300;
+  background: linear-gradient(145deg, #ffffff 0%, #fef2f2 100%);
+}
+
+.emergency-stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 20px 25px -5px rgba(239, 68, 68, 0.1);
+}
+
+/* Loading states for emergency */
+.emergency-loading {
+  background: linear-gradient(90deg, #fef2f2 25%, #fee2e2 50%, #fef2f2 75%);
+  background-size: 200% 100%;
+  animation: emergency-shimmer 1.5s infinite;
+}
+
+@keyframes emergency-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+/* Emergency notification styles */
+.emergency-notification {
+  @apply border-l-4 border-red-500 bg-red-50 p-4 rounded-r-lg;
+  animation: slide-in-right 0.3s ease-out;
+}
+
+@keyframes slide-in-right {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Emergency modal styles */
+.emergency-modal {
+  @apply fixed inset-0 z-50 flex items-center justify-center;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+}
+
+.emergency-modal-content {
+  @apply bg-white rounded-2xl p-6 shadow-2xl border-2 border-red-200;
+  background: linear-gradient(145deg, #ffffff 0%, #fef2f2 100%);
+  max-width: 90vw;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+/* Responsive emergency styles */
+@media (max-width: 768px) {
+  .emergency-mobile-card {
+    @apply mx-2;
+  }
+  
+  .emergency-filter {
+    @apply mb-2;
+  }
+}
+
+/* Print styles for emergency */
+@media print {
+  .emergency-table {
+    @apply text-black bg-white;
+  }
+  
+  .emergency-mobile-card {
+    @apply shadow-none border border-gray-300;
+    break-inside: avoid;
+  }
+  
+  .emergency-action-button {
+    @apply hidden;
+  }
+}
+
+/* High contrast mode for emergency */
+@media (prefers-contrast: high) {
+  .emergency-table th {
+    @apply bg-white text-black border-2 border-black;
+  }
+  
+  .emergency-mobile-card {
+    @apply border-2 border-red-600;
+  }
+  
+  .severity-critical {
+    @apply bg-red-600 text-white;
+  }
+} 

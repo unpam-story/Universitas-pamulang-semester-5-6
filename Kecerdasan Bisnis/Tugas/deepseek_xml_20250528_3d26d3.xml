@@ -1,0 +1,91 @@
+<mxfile>
+    <diagram name="Page-1">
+        <mxGraphModel dx="1426" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="2" value="Teknik Data Mining" style="rounded=0;whiteSpace=wrap;html=1;fontSize=24;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" parent="1" vertex="1">
+                    <mxGeometry x="300" y="40" width="240" height="60"/>
+                </mxCell>
+                
+                <!-- KLASIFIKASI -->
+                <mxCell id="3" value="KLASIFIKASI (Mengelompokkan)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=16;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="150" width="200" height="80"/>
+                </mxCell>
+                <mxCell id="4" value="Contoh: Email spam atau bukan?" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=5;fontSize=14;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="240" width="200" height="40"/>
+                </mxCell>
+                <mxCell id="5" value="Keputusan: Blokir email atau masukkan inbox" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=5;fontSize=14;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="290" width="200" height="40"/>
+                </mxCell>
+                <mxCell id="6" value="Manfaat: Otomatis filter email" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=5;fontSize=14;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="340" width="200" height="40"/>
+                </mxCell>
+                
+                <!-- PREDIKSI -->
+                <mxCell id="7" value="PREDIKSI (Meramal)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=16;" parent="1" vertex="1">
+                    <mxGeometry x="320" y="150" width="200" height="80"/>
+                </mxCell>
+                <mxCell id="8" value="Contoh: Penjualan bulan depan berapa?" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=5;fontSize=14;" parent="1" vertex="1">
+                    <mxGeometry x="320" y="240" width="200" height="40"/>
+                </mxCell>
+                <mxCell id="9" value="Keputusan: Stok barang yang harus disiapkan" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=5;fontSize=14;" parent="1" vertex="1">
+                    <mxGeometry x="320" y="290" width="200" height="40"/>
+                </mxCell>
+                <mxCell id="10" value="Manfaat: Tidak kehabisan atau kelebihan stok" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=5;fontSize=14;" parent="1" vertex="1">
+                    <mxGeometry x="320" y="340" width="200" height="40"/>
+                </mxCell>
+                
+                <!-- CLUSTERING -->
+                <mxCell id="11" value="CLUSTERING (Pengelompokan)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="420" width="200" height="80"/>
+                </mxCell>
+                <mxCell id="12" value="Contoh: Pelanggan tipe apa saja?" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=5;fontSize=14;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="510" width="200" height="40"/>
+                </mxCell>
+                <mxCell id="13" value="Keputusan: Strategi marketing untuk setiap tipe" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=5;fontSize=14;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="560" width="200" height="40"/>
+                </mxCell>
+                <mxCell id="14" value="Manfaat: Marketing lebih tepat sasaran" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=5;fontSize=14;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="610" width="200" height="40"/>
+                </mxCell>
+                
+                <!-- ASOSIASI -->
+                <mxCell id="15" value="ASOSIASI (Hubungan)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=16;" parent="1" vertex="1">
+                    <mxGeometry x="320" y="420" width="200" height="80"/>
+                </mxCell>
+                <mxCell id="16" value="Contoh: Yang beli A biasanya beli B" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=5;fontSize=14;" parent="1" vertex="1">
+                    <mxGeometry x="320" y="510" width="200" height="40"/>
+                </mxCell>
+                <mxCell id="17" value="Keputusan: Letakkan A dan B berdekatan" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=5;fontSize=14;" parent="1" vertex="1">
+                    <mxGeometry x="320" y="560" width="200" height="40"/>
+                </mxCell>
+                <mxCell id="18" value="Manfaat: Penjualan meningkat" style="rounded=0;whiteSpace=wrap;html=1;align=left;spacingLeft=5;fontSize=14;" parent="1" vertex="1">
+                    <mxGeometry x="320" y="610" width="200" height="40"/>
+                </mxCell>
+                
+                <!-- Connectors -->
+                <mxCell id="19" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="3" target="4" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="180" y="230" as="sourcePoint"/>
+                        <mxPoint x="230" y="180" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="20" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="4" target="5" edge="1"/>
+                <mxCell id="21" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="5" target="6" edge="1"/>
+                
+                <mxCell id="22" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="7" target="8" edge="1"/>
+                <mxCell id="23" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="8" target="9" edge="1"/>
+                <mxCell id="24" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="9" target="10" edge="1"/>
+                
+                <mxCell id="25" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="11" target="12" edge="1"/>
+                <mxCell id="26" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="12" target="13" edge="1"/>
+                <mxCell id="27" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="13" target="14" edge="1"/>
+                
+                <mxCell id="28" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="15" target="16" edge="1"/>
+                <mxCell id="29" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="16" target="17" edge="1"/>
+                <mxCell id="30" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="17" target="18" edge="1"/>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

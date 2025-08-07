@@ -1,0 +1,357 @@
+.financial-table {
+  @apply w-full;
+}
+
+/* Financial mobile card styles */
+.financial-mobile-card {
+  @apply transition-all duration-300;
+  background: linear-gradient(145deg, #ffffff 0%, #f0fdf4 100%);
+  border-left: 4px solid transparent;
+  border-image: linear-gradient(45deg, #059669, #10b981, #ffd700) 1;
+}
+
+.financial-mobile-card:hover {
+  @apply shadow-xl;
+  transform: translateY(-4px) scale(1.02);
+  border-left-color: #10b981;
+  box-shadow: 0 20px 25px -5px rgba(16, 185, 129, 0.1), 0 10px 10px -5px rgba(16, 185, 129, 0.04);
+}
+
+/* Islamic pattern decorations for financial */
+.financial-mobile-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 80px;
+  height: 80px;
+  opacity: 0.03;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M20 0L40 20L20 40L0 20Z' fill='%2310B981'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-size: contain;
+  pointer-events: none;
+}
+
+/* Financial specific table styles */
+.financial-table table {
+  @apply w-full table-auto;
+}
+
+.financial-table th {
+  @apply bg-gradient-to-r from-emerald-50 to-green-50 text-gray-700 font-semibold;
+  position: relative;
+}
+
+.financial-table th::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #059669, #10b981, #ffd700);
+  opacity: 0.3;
+}
+
+.financial-table tbody tr {
+  @apply transition-all duration-200;
+  border-bottom: 1px solid rgba(16, 185, 129, 0.1);
+}
+
+.financial-table tbody tr:hover {
+  @apply bg-gradient-to-r from-emerald-50/30 via-green-50/20 to-emerald-50/30;
+  box-shadow: 0 2px 4px rgba(16, 185, 129, 0.1);
+}
+
+/* Transaction type badges */
+.transaction-income {
+  @apply bg-green-100 text-green-800 border-green-200;
+  position: relative;
+}
+
+.transaction-income::before {
+  content: '+';
+  font-weight: bold;
+  margin-right: 2px;
+}
+
+.transaction-expense {
+  @apply bg-red-100 text-red-800 border-red-200;
+  position: relative;
+}
+
+.transaction-expense::before {
+  content: '-';
+  font-weight: bold;
+  margin-right: 2px;
+}
+
+.transaction-refund {
+  @apply bg-blue-100 text-blue-800 border-blue-200;
+}
+
+/* Status badges */
+.status-completed {
+  @apply bg-green-100 text-green-700 border-green-200;
+}
+
+.status-pending {
+  @apply bg-amber-100 text-amber-700 border-amber-200;
+  animation: pulse 2s infinite;
+}
+
+.status-failed {
+  @apply bg-red-100 text-red-700 border-red-200;
+}
+
+.status-active {
+  @apply bg-blue-100 text-blue-700 border-blue-200;
+}
+
+.status-suspended {
+  @apply bg-red-100 text-red-700 border-red-200;
+}
+
+/* Financial amount display */
+.amount-positive {
+  @apply text-green-600 font-bold;
+}
+
+.amount-negative {
+  @apply text-red-600 font-bold;
+}
+
+.amount-neutral {
+  @apply text-blue-600 font-bold;
+}
+
+/* Progress bars for utilization */
+.utilization-bar {
+  @apply bg-gray-200 rounded-full h-2 overflow-hidden;
+}
+
+.utilization-fill {
+  @apply h-full rounded-full transition-all duration-500;
+  background: linear-gradient(45deg, #059669, #10b981);
+}
+
+.utilization-high {
+  background: linear-gradient(45deg, #059669, #10b981);
+}
+
+.utilization-medium {
+  background: linear-gradient(45deg, #f59e0b, #d97706);
+}
+
+.utilization-low {
+  background: linear-gradient(45deg, #ef4444, #dc2626);
+}
+
+/* Financial action buttons */
+.financial-action-button {
+  @apply transition-all duration-200 p-2 rounded-lg;
+}
+
+.financial-action-button:hover {
+  @apply shadow-md transform scale-105;
+}
+
+.financial-action-view {
+  @apply text-blue-600 hover:bg-blue-50 hover:text-blue-700;
+}
+
+.financial-action-edit {
+  @apply text-emerald-600 hover:bg-emerald-50 hover:text-emerald-700;
+}
+
+.financial-action-delete {
+  @apply text-red-600 hover:bg-red-50 hover:text-red-700;
+}
+
+/* Payment method indicators */
+.payment-qris {
+  @apply bg-purple-100 text-purple-700 border-purple-200;
+}
+
+.payment-bank {
+  @apply bg-blue-100 text-blue-700 border-blue-200;
+}
+
+.payment-credit {
+  @apply bg-amber-100 text-amber-700 border-amber-200;
+}
+
+.payment-cash {
+  @apply bg-gray-100 text-gray-700 border-gray-200;
+}
+
+/* Financial filter controls */
+.financial-filter {
+  @apply transition-all duration-200 border-2;
+  border-color: rgba(16, 185, 129, 0.2);
+}
+
+.financial-filter:focus {
+  @apply ring-2 ring-emerald-500 ring-opacity-50 border-emerald-500;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.1);
+}
+
+/* Financial stats cards */
+.financial-stat-card {
+  @apply bg-white rounded-2xl p-6 shadow-lg border border-emerald-200 hover:shadow-xl transition-all duration-300;
+  background: linear-gradient(145deg, #ffffff 0%, #f0fdf4 100%);
+}
+
+.financial-stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 20px 25px -5px rgba(16, 185, 129, 0.1);
+}
+
+/* Currency formatting */
+.currency-idr {
+  font-family: 'Figtree', sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+.currency-large {
+  @apply text-2xl font-bold;
+}
+
+.currency-medium {
+  @apply text-lg font-semibold;
+}
+
+.currency-small {
+  @apply text-sm font-medium;
+}
+
+/* Islamic finance compliance indicators */
+.halal-compliant {
+  @apply bg-green-100 text-green-700 border-green-200;
+  position: relative;
+}
+
+.halal-compliant::after {
+  content: '✓';
+  position: absolute;
+  right: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 10px;
+  color: #059669;
+}
+
+/* Loading states for financial */
+.financial-loading {
+  background: linear-gradient(90deg, #f0fdf4 25%, #dcfce7 50%, #f0fdf4 75%);
+  background-size: 200% 100%;
+  animation: financial-shimmer 1.5s infinite;
+}
+
+@keyframes financial-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+/* Financial modal styles */
+.financial-modal {
+  @apply fixed inset-0 z-50 flex items-center justify-center;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+}
+
+.financial-modal-content {
+  @apply bg-white rounded-2xl p-6 shadow-2xl border-2 border-emerald-200;
+  background: linear-gradient(145deg, #ffffff 0%, #f0fdf4 100%);
+  max-width: 90vw;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+/* Subsidy program styles */
+.subsidy-program {
+  @apply bg-gradient-to-r from-emerald-50 to-green-50 border border-emerald-200 rounded-xl p-4;
+}
+
+.subsidy-beneficiary {
+  @apply text-emerald-700 font-medium;
+}
+
+.subsidy-amount {
+  @apply text-emerald-600 font-bold text-lg;
+}
+
+/* Financial notifications */
+.financial-notification {
+  @apply border-l-4 border-emerald-500 bg-emerald-50 p-4 rounded-r-lg;
+  animation: slide-in-left 0.3s ease-out;
+}
+
+@keyframes slide-in-left {
+  from {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Responsive financial styles */
+@media (max-width: 768px) {
+  .financial-mobile-card {
+    @apply mx-2;
+  }
+  
+  .financial-filter {
+    @apply mb-2;
+  }
+  
+  .currency-large {
+    @apply text-lg;
+  }
+}
+
+/* Print styles for financial */
+@media print {
+  .financial-table {
+    @apply text-black bg-white;
+  }
+  
+  .financial-mobile-card {
+    @apply shadow-none border border-gray-300;
+    break-inside: avoid;
+  }
+  
+  .financial-action-button {
+    @apply hidden;
+  }
+  
+  .currency-idr::before {
+    content: 'Rp ';
+  }
+}
+
+/* High contrast mode for financial */
+@media (prefers-contrast: high) {
+  .financial-table th {
+    @apply bg-white text-black border-2 border-black;
+  }
+  
+  .financial-mobile-card {
+    @apply border-2 border-emerald-600;
+  }
+  
+  .transaction-income {
+    @apply bg-green-600 text-white;
+  }
+  
+  .transaction-expense {
+    @apply bg-red-600 text-white;
+  }
+} 

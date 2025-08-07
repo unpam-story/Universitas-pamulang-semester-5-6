@@ -1,0 +1,24 @@
+FROM node:23-alpine AS build
+
+WORKDIR /app
+
+COPY package.json package-lock.json ./
+
+RUN npm install
+
+COPY . .
+
+RUN npm run build
+
+FROM nginx:1.27.4-alpine-slim
+RUN apk add --no-cache curl
+RUN rm /etc/nginx/conf.d/default.conf
+
+COPY nginx.conf /etc/nginx/nginx.conf
+COPY default.conf /etc/nginx/conf.d/default.conf
+
+COPY --from=build /app/dist /usr/share/nginx/html
+COPY --from=build /app/src/assets /usr/share/nginx/html/src/assets
+EXPOSE 80
+
+CMD ["nginx", "-g", "daemon off;"]

@@ -1,0 +1,302 @@
+.analytics-table {
+  @apply w-full;
+}
+
+/* Analytics mobile card styles */
+.analytics-mobile-card {
+  @apply transition-all duration-300;
+  background: linear-gradient(145deg, #ffffff 0%, #f8fafc 100%);
+  border-left: 4px solid transparent;
+  border-image: linear-gradient(45deg, #1e3a8a, #059669, #d97706) 1;
+}
+
+.analytics-mobile-card:hover {
+  @apply shadow-xl;
+  transform: translateY(-4px) scale(1.02);
+  border-left-color: #059669;
+  box-shadow: 0 20px 25px -5px rgba(5, 150, 105, 0.1), 0 10px 10px -5px rgba(5, 150, 105, 0.04);
+}
+
+/* Islamic pattern decorations for analytics */
+.analytics-mobile-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 80px;
+  height: 80px;
+  opacity: 0.03;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M20 0L40 20L20 40L0 20Z' fill='%23059669'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-size: contain;
+  pointer-events: none;
+}
+
+/* Analytics specific table styles */
+.analytics-table table {
+  @apply w-full table-auto;
+}
+
+.analytics-table th {
+  @apply bg-gradient-to-r from-slate-50 to-blue-50 text-gray-700 font-semibold;
+  position: relative;
+}
+
+.analytics-table th::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #1e3a8a, #059669, #d97706);
+  opacity: 0.3;
+}
+
+.analytics-table tbody tr {
+  @apply transition-all duration-200;
+  border-bottom: 1px solid rgba(5, 150, 105, 0.1);
+}
+
+.analytics-table tbody tr:hover {
+  @apply bg-gradient-to-r from-blue-50/30 via-emerald-50/20 to-blue-50/30;
+  box-shadow: 0 2px 4px rgba(5, 150, 105, 0.1);
+}
+
+/* Trend indicators */
+.trend-up {
+  @apply text-green-600;
+}
+
+.trend-down {
+  @apply text-red-600;
+}
+
+.trend-stable {
+  @apply text-gray-600;
+}
+
+/* Metric category badges */
+.category-usage {
+  @apply bg-blue-100 text-blue-800 border-blue-200;
+}
+
+.category-users {
+  @apply bg-emerald-100 text-emerald-800 border-emerald-200;
+}
+
+.category-financial {
+  @apply bg-amber-100 text-amber-800 border-amber-200;
+}
+
+.category-performance {
+  @apply bg-indigo-100 text-indigo-800 border-indigo-200;
+}
+
+.category-behavior {
+  @apply bg-purple-100 text-purple-800 border-purple-200;
+}
+
+/* Efficiency progress bars */
+.efficiency-bar {
+  @apply bg-gray-200 rounded-full h-2 overflow-hidden;
+}
+
+.efficiency-fill {
+  @apply h-full rounded-full transition-all duration-500;
+}
+
+.efficiency-high {
+  background: linear-gradient(45deg, #059669, #10b981);
+}
+
+.efficiency-medium {
+  background: linear-gradient(45deg, #f59e0b, #d97706);
+}
+
+.efficiency-low {
+  background: linear-gradient(45deg, #ef4444, #dc2626);
+}
+
+/* Analytics action buttons */
+.analytics-action-button {
+  @apply transition-all duration-200 p-2 rounded-lg;
+}
+
+.analytics-action-button:hover {
+  @apply shadow-md transform scale-105;
+}
+
+.analytics-action-view {
+  @apply text-blue-600 hover:bg-blue-50 hover:text-blue-700;
+}
+
+.analytics-action-export {
+  @apply text-emerald-600 hover:bg-emerald-50 hover:text-emerald-700;
+}
+
+.analytics-action-delete {
+  @apply text-red-600 hover:bg-red-50 hover:text-red-700;
+}
+
+/* Value formatting */
+.value-large {
+  @apply text-2xl font-bold text-gray-900;
+}
+
+.value-medium {
+  @apply text-lg font-semibold text-gray-800;
+}
+
+.value-small {
+  @apply text-sm font-medium text-gray-700;
+}
+
+/* Time period indicators */
+.period-today {
+  @apply bg-green-100 text-green-700 border-green-200;
+}
+
+.period-week {
+  @apply bg-blue-100 text-blue-700 border-blue-200;
+}
+
+.period-month {
+  @apply bg-purple-100 text-purple-700 border-purple-200;
+}
+
+.period-year {
+  @apply bg-orange-100 text-orange-700 border-orange-200;
+}
+
+/* Analytics filter controls */
+.analytics-filter {
+  @apply transition-all duration-200 border-2;
+  border-color: rgba(5, 150, 105, 0.2);
+}
+
+.analytics-filter:focus {
+  @apply ring-2 ring-emerald-500 ring-opacity-50 border-emerald-500;
+  box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.1);
+}
+
+/* Loading states for analytics */
+.analytics-loading {
+  background: linear-gradient(90deg, #f8fafc 25%, #e2e8f0 50%, #f8fafc 75%);
+  background-size: 200% 100%;
+  animation: analytics-shimmer 1.5s infinite;
+}
+
+@keyframes analytics-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+/* Analytics modal styles */
+.analytics-modal {
+  @apply fixed inset-0 z-50 flex items-center justify-center;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+}
+
+.analytics-modal-content {
+  @apply bg-white rounded-2xl p-6 shadow-2xl border-2 border-emerald-200;
+  background: linear-gradient(145deg, #ffffff 0%, #f8fafc 100%);
+  max-width: 90vw;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+/* Chart container styles */
+.chart-container {
+  @apply bg-white rounded-xl border border-gray-200 p-6;
+  background: linear-gradient(145deg, #ffffff 0%, #f8fafc 100%);
+}
+
+.chart-title {
+  @apply text-lg font-bold text-gray-800 mb-4 flex items-center space-x-2;
+}
+
+/* Metric comparison styles */
+.metric-comparison {
+  @apply grid grid-cols-2 gap-4 p-4 bg-gray-50 rounded-xl;
+}
+
+.metric-comparison-item {
+  @apply text-center;
+}
+
+.metric-comparison-label {
+  @apply text-xs text-gray-500 uppercase tracking-wide mb-1;
+}
+
+.metric-comparison-value {
+  @apply text-lg font-bold;
+}
+
+/* Responsive analytics styles */
+@media (max-width: 768px) {
+  .analytics-mobile-card {
+    @apply mx-2;
+  }
+  
+  .analytics-filter {
+    @apply mb-2;
+  }
+  
+  .value-large {
+    @apply text-xl;
+  }
+  
+  .chart-container {
+    @apply p-4;
+  }
+}
+
+/* Print styles for analytics */
+@media print {
+  .analytics-table {
+    @apply text-black bg-white;
+  }
+  
+  .analytics-mobile-card {
+    @apply shadow-none border border-gray-300;
+    break-inside: avoid;
+  }
+  
+  .analytics-action-button {
+    @apply hidden;
+  }
+  
+  .chart-container {
+    @apply shadow-none border border-gray-300;
+    break-inside: avoid;
+  }
+}
+
+/* High contrast mode for analytics */
+@media (prefers-contrast: high) {
+  .analytics-table th {
+    @apply bg-white text-black border-2 border-black;
+  }
+  
+  .analytics-mobile-card {
+    @apply border-2 border-emerald-600;
+  }
+  
+  .trend-up {
+    @apply bg-green-600 text-white;
+  }
+  
+  .trend-down {
+    @apply bg-red-600 text-white;
+  }
+  
+  .category-usage {
+    @apply bg-blue-600 text-white;
+  }
+} 

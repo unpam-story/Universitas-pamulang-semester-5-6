@@ -1,0 +1,185 @@
+<mxfile host="Electron" modified="2025-04-24T10:00:00.000Z" agent="5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/14.6.13 Chrome/89.0.4389.128 Electron/12.0.7 Safari/537.36" etag="your-etag" version="14.6.13" type="device">
+  <diagram id="BelanjaKita_Flowchart" name="BelanjaKita System Flowchart">
+    <mxGraphModel dx="1422" dy="825" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- Utility Computing Core -->
+        <mxCell id="UC-Container" value="Utility Computing (VM, DB)" style="swimlane;startSize=30;fontSize=14;fillColor=#4CAF50;strokeColor=#4CAF50;fontColor=#FFFFFF;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="280" y="280" width="280" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="UC-Backend" value="Backend Services" style="rounded=1;fillColor=#29B6F6;strokeColor=#29B6F6;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="UC-Container">
+          <mxGeometry x="30" y="50" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="UC-Database" value="Database Storage" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#29B6F6;strokeColor=#29B6F6;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="UC-Container">
+          <mxGeometry x="190" y="45" width="60" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="UC-API" value="API Gateway" style="rounded=1;fillColor=#29B6F6;strokeColor=#29B6F6;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="UC-Container">
+          <mxGeometry x="30" y="130" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="UC-Auth" value="Authentication Service" style="rounded=1;fillColor=#29B6F6;strokeColor=#29B6F6;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="UC-Container">
+          <mxGeometry x="180" y="130" width="80" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="UC-DB-API" value="" style="endArrow=classic;startArrow=classic;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="UC-Container" source="UC-Backend" target="UC-Database">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="130" y="90" as="sourcePoint" />
+            <mxPoint x="180" y="40" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UC-API-Backend" value="" style="endArrow=classic;startArrow=classic;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="UC-Container" source="UC-API" target="UC-Backend">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="160" y="90" as="sourcePoint" />
+            <mxPoint x="200" y="95" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UC-API-DB" value="" style="endArrow=classic;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="UC-Container" source="UC-API" target="UC-Database">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="100" y="140" as="sourcePoint" />
+            <mxPoint x="100" y="120" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="220" y="155" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Admin Section -->
+        <mxCell id="AdminSection" value="Admin Side (e-tokoKami)" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#FFA726;strokeColor=#FFA726;fontColor=#FFFFFF;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="80" y="100" width="180" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="AdminPanel" value="Admin Panel" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;" vertex="1" parent="AdminSection">
+          <mxGeometry y="30" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ProductManagement" value="Kelola Produk" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;" vertex="1" parent="AdminSection">
+          <mxGeometry y="60" width="180" height="40" as="geometry" />
+        </mxCell>
+        
+        <!-- Developer Section -->
+        <mxCell id="DevSection" value="Developer Side" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#FFA726;strokeColor=#FFA726;fontColor=#FFFFFF;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="600" y="100" width="180" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="DevTools" value="Development Tools" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;" vertex="1" parent="DevSection">
+          <mxGeometry y="30" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="CICD" value="CI/CD Pipeline" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;" vertex="1" parent="DevSection">
+          <mxGeometry y="60" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="CodeRepo" value="Code Repository" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;" vertex="1" parent="DevSection">
+          <mxGeometry y="90" width="180" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- Customer Section: Web -->
+        <mxCell id="WebUserSection" value="Web Customer" style="swimlane;fontSize=14;fillColor=#FFA726;strokeColor=#FFA726;fontColor=#FFFFFF;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="80" y="560" width="180" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="WebApp" value="User Web App&#xa;(Customer View)" style="rounded=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=12;" vertex="1" parent="WebUserSection">
+          <mxGeometry x="30" y="50" width="120" height="60" as="geometry" />
+        </mxCell>
+        
+        <!-- Customer Section: Mobile 1 -->
+        <mxCell id="MobileUserSection1" value="Mobile Customer 1" style="swimlane;fontSize=14;fillColor=#FFA726;strokeColor=#FFA726;fontColor=#FFFFFF;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="600" y="560" width="180" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="MobileApp1" value="Mobile Client" style="rounded=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=12;" vertex="1" parent="MobileUserSection1">
+          <mxGeometry x="30" y="50" width="120" height="60" as="geometry" />
+        </mxCell>
+        
+        <!-- Customer Section: Mobile 2 -->
+        <mxCell id="MobileUserSection2" value="Mobile Customer 2" style="swimlane;fontSize=14;fillColor=#FFA726;strokeColor=#FFA726;fontColor=#FFFFFF;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="330" y="560" width="180" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="MobileApp2" value="Mobile Client" style="rounded=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=12;" vertex="1" parent="MobileUserSection2">
+          <mxGeometry x="30" y="50" width="120" height="60" as="geometry" />
+        </mxCell>
+        
+        <!-- Connection Lines -->
+        <!-- Admin to UC -->
+        <mxCell id="Admin-Auth" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=0;entryDy=0;dashed=1;dashPattern=8 8;strokeWidth=2;" edge="1" parent="1" source="AdminSection" target="UC-Container">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="430" as="sourcePoint" />
+            <mxPoint x="450" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Admin-API" value="Manage Products" style="endArrow=classic;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=1;fontSize=10;" edge="1" parent="1" source="AdminSection" target="UC-API">
+          <mxGeometry x="-0.1965" y="-10" relative="1" as="geometry">
+            <mxPoint x="400" y="430" as="sourcePoint" />
+            <mxPoint x="450" y="380" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="215" y="435" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Developer to UC -->
+        <mxCell id="Dev-UC" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;dashed=1;dashPattern=8 8;strokeWidth=2;" edge="1" parent="1" source="DevSection" target="UC-Container">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="430" as="sourcePoint" />
+            <mxPoint x="450" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Dev-Backend" value="Deploy" style="endArrow=classic;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=1;fontSize=10;" edge="1" parent="1" source="DevSection" target="UC-Backend">
+          <mxGeometry x="-0.1351" y="-10" relative="1" as="geometry">
+            <mxPoint x="225" y="210" as="sourcePoint" />
+            <mxPoint x="320" y="435" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="645" y="360" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Web User to UC -->
+        <mxCell id="Web-UC" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;dashed=1;dashPattern=8 8;strokeWidth=2;" edge="1" parent="1" source="WebUserSection" target="UC-Container">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="430" as="sourcePoint" />
+            <mxPoint x="450" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Web-API" value="Browse Products" style="endArrow=classic;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=1;fontSize=10;" edge="1" parent="1" source="WebUserSection" target="UC-API">
+          <mxGeometry x="0.0456" y="-10" relative="1" as="geometry">
+            <mxPoint x="225" y="210" as="sourcePoint" />
+            <mxPoint x="320" y="435" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="215" y="435" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Mobile User 1 to UC -->
+        <mxCell id="Mobile1-UC" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;dashed=1;dashPattern=8 8;strokeWidth=2;" edge="1" parent="1" source="MobileUserSection1" target="UC-Container">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="430" as="sourcePoint" />
+            <mxPoint x="450" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Mobile1-API" value="Browse Products" style="endArrow=classic;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=1;fontSize=10;" edge="1" parent="1" source="MobileUserSection1" target="UC-API">
+          <mxGeometry x="0.0118" y="15" relative="1" as="geometry">
+            <mxPoint x="225" y="210" as="sourcePoint" />
+            <mxPoint x="320" y="435" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="645" y="435" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Mobile User 2 to UC -->
+        <mxCell id="Mobile2-UC" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;dashed=1;dashPattern=8 8;strokeWidth=2;" edge="1" parent="1" source="MobileUserSection2" target="UC-Container">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="430" as="sourcePoint" />
+            <mxPoint x="450" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Mobile2-API" value="Browse Products" style="endArrow=classic;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeWidth=1;fontSize=10;" edge="1" parent="1" source="MobileApp2" target="UC-API">
+          <mxGeometry x="-0.1111" relative="1" as="geometry">
+            <mxPoint x="225" y="210" as="sourcePoint" />
+            <mxPoint x="320" y="435" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

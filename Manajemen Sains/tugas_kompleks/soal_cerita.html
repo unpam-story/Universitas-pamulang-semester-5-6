@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soal Cerita Metode Substitusi dan Eliminasi</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', serif;
+            line-height: 1.6;
+            margin: 2cm;
+            color: #333;
+            background: white;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #333;
+            padding-bottom: 15px;
+        }
+        
+        .header h1 {
+            margin: 0;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        
+        .header p {
+            margin: 5px 0;
+            font-style: italic;
+            color: #666;
+        }
+        
+        .soal {
+            margin-bottom: 40px;
+            page-break-inside: avoid;
+        }
+        
+        .soal-header {
+            background: #f0f0f0;
+            padding: 10px;
+            border-left: 4px solid #333;
+            margin-bottom: 15px;
+        }
+        
+        .soal-header h2 {
+            margin: 0;
+            font-size: 18px;
+        }
+        
+        .metode {
+            background: #e8f4f8;
+            padding: 8px;
+            border-radius: 5px;
+            margin: 10px 0;
+            font-weight: bold;
+            color: #0066cc;
+        }
+        
+        .diketahui, .misalkan, .sistem, .penyelesaian, .jawaban {
+            margin: 15px 0;
+        }
+        
+        .diketahui h3, .misalkan h3, .sistem h3, .penyelesaian h3, .jawaban h3 {
+            margin: 0 0 8px 0;
+            font-size: 14px;
+            font-weight: bold;
+            color: #444;
+        }
+        
+        .persamaan {
+            background: #f8f8f8;
+            padding: 10px;
+            margin: 10px 0;
+            border-left: 3px solid #ddd;
+            font-family: 'Courier New', monospace;
+        }
+        
+        .langkah {
+            margin: 10px 0;
+            padding-left: 20px;
+        }
+        
+        .hasil {
+            background: #e8f5e8;
+            padding: 10px;
+            border: 1px solid #4CAF50;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        
+        .separator {
+            text-align: center;
+            margin: 30px 0;
+            font-size: 20px;
+            color: #ccc;
+        }
+        
+        ul {
+            margin: 5px 0;
+            padding-left: 20px;
+        }
+        
+        li {
+            margin: 3px 0;
+        }
+        
+        @media print {
+            body { margin: 1.5cm; }
+            .soal { page-break-inside: avoid; }
+        }
+    </style>
+</head>
+<body>
+    <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 20px;">
+        <div style="text-align: left; font-size: 14px; line-height: 1.4;">
+            <strong>Nama:</strong> Arif Frima Ari Suwadji<br>
+            <strong>NIM:</strong> 221011700443
+        </div>
+        <div style="text-align: center; flex-grow: 1;">
+            <strong style="font-size: 14px;">Matkul:</strong> Manajemen Sains
+        </div>
+        <div style="width: 150px;"></div>
+    </div>
+    
+    <!-- <div class="header">
+        <h1>PENYELESAIAN SOAL CERITA</h1>
+        <p>Metode Substitusi dan Eliminasi</p>
+        <p>Sistem Persamaan Linear Dua Variabel (SPLDV) & Tiga Variabel (SPLTV)</p>
+    </div> -->
+
+    <div class="soal">
+        <div class="soal-header">
+            <h2>Soal 1: Harga Buku dan Pensil</h2>
+        </div>
+        
+        <div class="metode">📍 Metode: ELIMINASI</div>
+        
+        <div class="diketahui">
+            <h3>Diketahui:</h3>
+            <ul>
+                <li>4 buku tulis + 3 pensil = Rp19.500</li>
+                <li>2 buku tulis + 4 pensil = Rp16.000</li>
+            </ul>
+        </div>
+        
+        <div class="misalkan">
+            <h3>Misalkan:</h3>
+            <ul>
+                <li>x = harga 1 buku tulis</li>
+                <li>y = harga 1 pensil</li>
+            </ul>
+        </div>
+        
+        <div class="sistem">
+            <h3>Sistem Persamaan:</h3>
+            <div class="persamaan">
+                4x + 3y = 19.500 ... (1)<br>
+                2x + 4y = 16.000 ... (2)
+            </div>
+        </div>
+        
+        <div class="penyelesaian">
+            <h3>Penyelesaian dengan Metode Eliminasi:</h3>
+            <div class="langkah">
+                <p><strong>Langkah 1:</strong> Eliminasi variabel x</p>
+                <div class="persamaan">
+                    Persamaan (2) × 2: 4x + 8y = 32.000 ... (3)
+                </div>
+                
+                <p><strong>Langkah 2:</strong> Kurangkan persamaan (1) dari (3)</p>
+                <div class="persamaan">
+                    (4x + 8y) - (4x + 3y) = 32.000 - 19.500<br>
+                    5y = 12.500<br>
+                    y = 2.500
+                </div>
+                
+                <p><strong>Langkah 3:</strong> Substitusi y = 2.500 ke persamaan (2)</p>
+                <div class="persamaan">
+                    2x + 4(2.500) = 16.000<br>
+                    2x + 10.000 = 16.000<br>
+                    2x = 6.000<br>
+                    x = 3.000
+                </div>
+            </div>
+        </div>
+        
+        <div class="jawaban">
+            <h3>Jawaban:</h3>
+            <div class="hasil">
+                Harga buku tulis = Rp3.000<br>
+                Harga pensil = Rp2.500
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="soal">
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 20px;">
+            <div style="text-align: left; font-size: 14px; line-height: 1.4;">
+                <strong>Nama:</strong> Arif Frima Ari Suwadji<br>
+                <strong>NIM:</strong> 221011700443
+            </div>
+            <div style="text-align: center; flex-grow: 1;">
+                <strong style="font-size: 14px;">Matkul:</strong> Manajemen Sains
+            </div>
+            <div style="width: 150px;"></div>
+        </div>
+        <div class="soal-header">
+            <h2>Soal 2: Pembagian Kelompok Siswa</h2>
+        </div>
+        
+        <div class="metode">📍 Metode: SUBSTITUSI</div>
+        
+        <div class="diketahui">
+            <h3>Diketahui:</h3>
+            <ul>
+                <li>Total siswa = 35 orang</li>
+                <li>Total kelompok = 8 kelompok</li>
+                <li>Kelompok terdiri dari 4 atau 5 orang</li>
+            </ul>
+        </div>
+        
+        <div class="misalkan">
+            <h3>Misalkan:</h3>
+            <ul>
+                <li>x = jumlah kelompok beranggotakan 4 orang</li>
+                <li>y = jumlah kelompok beranggotakan 5 orang</li>
+            </ul>
+        </div>
+        
+        <div class="sistem">
+            <h3>Sistem Persamaan:</h3>
+            <div class="persamaan">
+                x + y = 8 ... (1)<br>
+                4x + 5y = 35 ... (2)
+            </div>
+        </div>
+        
+        <div class="penyelesaian">
+            <h3>Penyelesaian dengan Metode Substitusi:</h3>
+            <div class="langkah">
+                <p><strong>Langkah 1:</strong> Dari persamaan (1), nyatakan x dalam y</p>
+                <div class="persamaan">
+                    x = 8 - y ... (3)
+                </div>
+                
+                <p><strong>Langkah 2:</strong> Substitusi (3) ke persamaan (2)</p>
+                <div class="persamaan">
+                    4(8 - y) + 5y = 35<br>
+                    32 - 4y + 5y = 35<br>
+                    32 + y = 35<br>
+                    y = 3
+                </div>
+                
+                <p><strong>Langkah 3:</strong> Substitusi y = 3 ke persamaan (3)</p>
+                <div class="persamaan">
+                    x = 8 - 3 = 5
+                </div>
+            </div>
+        </div>
+        
+        <div class="jawaban">
+            <h3>Jawaban:</h3>
+            <div class="hasil">
+                5 kelompok beranggotakan 4 orang<br>
+                3 kelompok beranggotakan 5 orang
+            </div>
+        </div>
+    </div>
+
+    <div class="soal">
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 20px;">
+            <div style="text-align: left; font-size: 14px; line-height: 1.4;">
+                <strong>Nama:</strong> Arif Frima Ari Suwadji<br>
+                <strong>NIM:</strong> 221011700443
+            </div>
+            <div style="text-align: center; flex-grow: 1;">
+                <strong style="font-size: 14px;">Matkul:</strong> Manajemen Sains
+            </div>
+            <div style="width: 150px;"></div>
+        </div>
+        <div class="soal-header">
+            <h2>Soal 3: Harga Permen dan Coklat</h2>
+        </div>
+        
+        <div class="metode">📍 Metode: SUBSTITUSI LANGSUNG</div>
+        
+        <div class="diketahui">
+            <h3>Diketahui:</h3>
+            <ul>
+                <li>5 permen + 3 coklat = Rp9.500</li>
+                <li>Harga 1 permen = Rp1.000</li>
+            </ul>
+        </div>
+        
+        <div class="misalkan">
+            <h3>Misalkan:</h3>
+            <ul>
+                <li>x = harga 1 coklat</li>
+            </ul>
+        </div>
+        
+        <div class="penyelesaian">
+            <h3>Penyelesaian dengan Substitusi Langsung:</h3>
+            <div class="langkah">
+                <p><strong>Langkah 1:</strong> Substitusi harga permen yang diketahui</p>
+                <div class="persamaan">
+                    5(1.000) + 3x = 9.500<br>
+                    5.000 + 3x = 9.500<br>
+                    3x = 4.500<br>
+                    x = 1.500
+                </div>
+            </div>
+        </div>
+        
+        <div class="jawaban">
+            <h3>Jawaban:</h3>
+            <div class="hasil">
+                Harga sebuah coklat = Rp1.500
+            </div>
+        </div>
+    </div>
+
+    <div class="soal">
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 20px;">
+            <div style="text-align: left; font-size: 14px; line-height: 1.4;">
+                <strong>Nama:</strong> Arif Frima Ari Suwadji<br>
+                <strong>NIM:</strong> 221011700443
+            </div>
+            <div style="text-align: center; flex-grow: 1;">
+                <strong style="font-size: 14px;">Matkul:</strong> Manajemen Sains
+            </div>
+            <div style="width: 150px;"></div>
+        </div>
+        <div class="soal-header">
+            <h2>Soal 4: Harga Telur, Daging, dan Udang</h2>
+        </div>
+        
+        <div class="metode">📍 Metode: KOMBINASI SUBSTITUSI & ELIMINASI (SPLTV)</div>
+        
+        <div class="diketahui">
+            <h3>Diketahui:</h3>
+            <ul>
+                <li>5 kg telur + 2 kg daging + 1 kg udang = Rp305.000</li>
+                <li>3 kg telur + 1 kg daging = Rp131.000</li>
+                <li>3 kg daging + 2 kg udang = Rp360.000</li>
+            </ul>
+        </div>
+        
+        <div class="misalkan">
+            <h3>Misalkan:</h3>
+            <ul>
+                <li>x = harga per kg telur</li>
+                <li>y = harga per kg daging</li>
+                <li>z = harga per kg udang</li>
+            </ul>
+        </div>
+        
+        <div class="sistem">
+            <h3>Sistem Persamaan:</h3>
+            <div class="persamaan">
+                5x + 2y + z = 305.000 ... (1)<br>
+                3x + y = 131.000 ... (2)<br>
+                3y + 2z = 360.000 ... (3)
+            </div>
+        </div>
+        
+        <div class="penyelesaian">
+            <h3>Penyelesaian:</h3>
+            <div class="langkah">
+                <p><strong>Langkah 1:</strong> Dari persamaan (2), gunakan substitusi</p>
+                <div class="persamaan">
+                    y = 131.000 - 3x ... (4)
+                </div>
+                
+                <p><strong>Langkah 2:</strong> Substitusi (4) ke persamaan (1)</p>
+                <div class="persamaan">
+                    5x + 2(131.000 - 3x) + z = 305.000<br>
+                    5x + 262.000 - 6x + z = 305.000<br>
+                    -x + z = 43.000<br>
+                    z = x + 43.000 ... (5)
+                </div>
+                
+                <p><strong>Langkah 3:</strong> Substitusi (4) dan (5) ke persamaan (3)</p>
+                <div class="persamaan">
+                    3(131.000 - 3x) + 2(x + 43.000) = 360.000<br>
+                    393.000 - 9x + 2x + 86.000 = 360.000<br>
+                    479.000 - 7x = 360.000<br>
+                    -7x = -119.000<br>
+                    x = 17.000
+                </div>
+                
+                <p><strong>Langkah 4:</strong> Cari y dan z</p>
+                <div class="persamaan">
+                    y = 131.000 - 3(17.000) = 80.000<br>
+                    z = 17.000 + 43.000 = 60.000
+                </div>
+            </div>
+        </div>
+        
+        <div class="jawaban">
+            <h3>Jawaban:</h3>
+            <div class="hasil">
+                Harga telur = Rp17.000 per kg<br>
+                Harga daging = Rp80.000 per kg<br>
+                Harga udang = Rp60.000 per kg
+            </div>
+        </div>
+    </div>
+
+
+    <div class="soal">
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 20px;">
+            <div style="text-align: left; font-size: 14px; line-height: 1.4;">
+                <strong>Nama:</strong> Arif Frima Ari Suwadji<br>
+                <strong>NIM:</strong> 221011700443
+            </div>
+            <div style="text-align: center; flex-grow: 1;">
+                <strong style="font-size: 14px;">Matkul:</strong> Manajemen Sains
+            </div>
+            <div style="width: 150px;"></div>
+        </div>
+        <div class="soal-header">
+            <h2>Soal 5: Harga Jeruk, Salak, dan Apel</h2>
+        </div>
+        
+        <div class="metode">📍 Metode: ELIMINASI & SUBSTITUSI (SPLTV)</div>
+        
+        <div class="diketahui">
+            <h3>Diketahui:</h3>
+            <ul>
+                <li>1 kg jeruk + 3 kg salak + 2 kg apel = Rp33.000</li>
+                <li>2 kg jeruk + 1 kg salak + 1 kg apel = Rp23.500</li>
+                <li>1 kg jeruk + 2 kg salak + 3 kg apel = Rp36.500</li>
+            </ul>
+        </div>
+        
+        <div class="misalkan">
+            <h3>Misalkan:</h3>
+            <ul>
+                <li>x = harga per kg jeruk</li>
+                <li>y = harga per kg salak</li>
+                <li>z = harga per kg apel</li>
+            </ul>
+        </div>
+        
+        <div class="sistem">
+            <h3>Sistem Persamaan:</h3>
+            <div class="persamaan">
+                x + 3y + 2z = 33.000 ... (1)<br>
+                2x + y + z = 23.500 ... (2)<br>
+                x + 2y + 3z = 36.500 ... (3)
+            </div>
+        </div>
+        
+        <div class="penyelesaian">
+            <h3>Penyelesaian:</h3>
+            <div class="langkah">
+                <p><strong>Langkah 1:</strong> Eliminasi x dari persamaan (1) dan (3)</p>
+                <div class="persamaan">
+                    (x + 2y + 3z) - (x + 3y + 2z) = 36.500 - 33.000<br>
+                    -y + z = 3.500<br>
+                    z = y + 3.500 ... (4)
+                </div>
+                
+                <p><strong>Langkah 2:</strong> Eliminasi x dari persamaan (1) dan (2)</p>
+                <div class="persamaan">
+                    Persamaan (1) × 2: 2x + 6y + 4z = 66.000<br>
+                    Kurangi dengan persamaan (2):<br>  
+                    (2x + 6y + 4z) - (2x + y + z) = 66.000 - 23.500<br>
+                    5y + 3z = 42.500 ... (5)
+                </div>
+                
+                <p><strong>Langkah 3:</strong> Substitusi (4) ke (5)</p>
+                <div class="persamaan">
+                    5y + 3(y + 3.500) = 42.500<br>
+                    5y + 3y + 10.500 = 42.500<br>
+                    8y = 32.000<br>
+                    y = 4.000
+                </div>
+                
+                <p><strong>Langkah 4:</strong> Cari z dan x</p>
+                <div class="persamaan">
+                    z = 4.000 + 3.500 = 7.500<br>
+                    x + 3(4.000) + 2(7.500) = 33.000<br>
+                    x = 33.000 - 12.000 - 15.000 = 6.000
+                </div>
+            </div>
+        </div>
+        
+        <div class="jawaban">
+            <h3>Jawaban:</h3>
+            <div class="hasil">
+                Harga jeruk = Rp6.000 per kg<br>
+                Harga salak = Rp4.000 per kg<br>
+                Harga apel = Rp7.500 per kg
+            </div>
+        </div>
+    </div>
+
+    <div class="soal">
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 20px;">
+            <div style="text-align: left; font-size: 14px; line-height: 1.4;">
+                <strong>Nama:</strong> Arif Frima Ari Suwadji<br>
+                <strong>NIM:</strong> 221011700443
+            </div>
+            <div style="text-align: center; flex-grow: 1;">
+                <strong style="font-size: 14px;">Matkul:</strong> Manajemen Sains
+            </div>
+            <div style="width: 150px;"></div>
+        </div>
+        <div class="soal-header">
+            <h2>Soal 6: Produksi Mesin A, B, dan C</h2>
+        </div>
+        
+        <div class="metode">📍 Metode: ELIMINASI BERTAHAP (SPLTV)</div>
+        
+        <div class="diketahui">
+            <h3>Diketahui:</h3>
+            <ul>
+                <li>Mesin A + B + C = 5.700 lensa/minggu</li>
+                <li>Mesin A + B = 3.400 lensa/minggu</li>
+                <li>Mesin A + C = 4.200 lensa/minggu</li>
+            </ul>
+        </div>
+        
+        <div class="misalkan">
+            <h3>Misalkan:</h3>
+            <ul>
+                <li>x = produksi mesin A per minggu</li>
+                <li>y = produksi mesin B per minggu</li>
+                <li>z = produksi mesin C per minggu</li>
+            </ul>
+        </div>
+        
+        <div class="sistem">
+            <h3>Sistem Persamaan:</h3>
+            <div class="persamaan">
+                x + y + z = 5.700 ... (1)<br>
+                x + y = 3.400 ... (2)<br>
+                x + z = 4.200 ... (3)
+            </div>
+        </div>
+        
+        <div class="penyelesaian">
+            <h3>Penyelesaian dengan Eliminasi Bertahap:</h3>
+            <div class="langkah">
+                <p><strong>Langkah 1:</strong> Eliminasi z dari persamaan (1) dan (2)</p>
+                <div class="persamaan">
+                    (x + y + z) - (x + y) = 5.700 - 3.400<br>
+                    z = 2.300
+                </div>
+                
+                <p><strong>Langkah 2:</strong> Substitusi z = 2.300 ke persamaan (3)</p>
+                <div class="persamaan">
+                    x + 2.300 = 4.200<br>
+                    x = 1.900
+                </div>
+                
+                <p><strong>Langkah 3:</strong> Substitusi x = 1.900 ke persamaan (2)</p>
+                <div class="persamaan">
+                    1.900 + y = 3.400<br>
+                    y = 1.500
+                </div>
+            </div>
+        </div>
+        
+        <div class="jawaban">
+            <h3>Jawaban:</h3>
+            <div class="hasil">
+                Produksi mesin A = 1.900 lensa per minggu<br>
+                Produksi mesin B = 1.500 lensa per minggu<br>
+                Produksi mesin C = 2.300 lensa per minggu
+            </div>
+        </div>
+    </div>
+
+    <!-- <div style="margin-top: 40px; text-align: center; font-style: italic; color: #666; border-top: 1px solid #ccc; padding-top: 20px;">
+        <p><strong>Rangkuman Metode yang Digunakan:</strong></p>
+        <p>• Soal 1: Metode Eliminasi • Soal 2: Metode Substitusi • Soal 3: Substitusi Langsung</p>
+        <p>• Soal 4-6: Kombinasi Eliminasi dan Substitusi untuk SPLTV</p>
+    </div> -->
+</body>
+</html>

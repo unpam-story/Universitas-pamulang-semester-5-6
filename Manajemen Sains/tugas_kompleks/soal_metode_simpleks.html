@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contoh Soal Metode Simpleks (Teknik M)</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 2.54cm;
+        }
+        
+        body {
+            font-family: 'Times New Roman', serif;
+            font-size: 12pt;
+            line-height: 1.5;
+            color: #000;
+            background: white;
+            margin: 0;
+            padding: 20px;
+            max-width: 21cm;
+            margin: 0 auto;
+        }
+        
+        .student-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 20px;
+            font-size: 11pt;
+        }
+        
+        .student-left {
+            text-align: left;
+        }
+        
+        .student-center {
+            text-align: center;
+            flex-grow: 1;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #333;
+            padding-bottom: 15px;
+        }
+        
+        h1 {
+            font-size: 16pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 0;
+            color: #2c5234;
+        }
+        
+        h2 {
+            font-size: 14pt;
+            font-weight: bold;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            color: #2c5234;
+        }
+        
+        h3 {
+            font-size: 13pt;
+            font-weight: bold;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            color: #2c5234;
+        }
+        
+        .problem-statement {
+            background: #f8f9fa;
+            padding: 15px;
+            border-left: 4px solid #2c5234;
+            margin: 20px 0;
+        }
+        
+        .math-equation {
+            text-align: center;
+            margin: 15px 0;
+            font-weight: bold;
+        }
+        
+        .constraints {
+            margin-left: 20px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 10pt;
+        }
+        
+        th, td {
+            border: 1px solid #333;
+            padding: 8px;
+            text-align: center;
+        }
+        
+        th {
+            background-color: #2c5234;
+            color: white;
+            font-weight: bold;
+        }
+        
+        .basis-col {
+            background-color: #e8f5e8;
+            font-weight: bold;
+        }
+        
+        .solution-box {
+            background: #e8f5e8;
+            border: 2px solid #2c5234;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        
+        .step {
+            margin: 15px 0;
+            padding-left: 15px;
+        }
+        
+        .fraction {
+            font-family: 'Times New Roman', serif;
+        }
+        
+        .page-break {
+            page-break-before: always;
+        }
+        
+        .footer {
+            margin-top: 50px;
+            text-align: center;
+            font-size: 10pt;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="student-info">
+        <div class="student-left">
+            <strong>Nama:</strong> Arif Frima Ari Suwadji<br>
+            <strong>NIM:</strong> 221011700443
+        </div>
+        <div class="student-center">
+            <strong>Matkul:</strong> Manajemen Sains
+        </div>
+    </div>
+
+    <div class="header">
+        <h1>Contoh Soal dengan Menggunakan Metode Simpleks (Teknik M)</h1>
+    </div>
+
+    <h2>1. Persamaan matematis suatu program linier adalah sebagai berikut:</h2>
+    
+    <div class="problem-statement">
+        <div class="math-equation">
+            <strong>Minimasi:</strong> Z = 6X₁ + 7,5X₂
+        </div>
+        
+        <div style="margin-top: 15px;">
+            <strong>Dengan pembatas:</strong>
+            <div class="constraints">
+                • 7X₁ + 3X₂ ≥ 210<br>
+                • 6X₁ + 12X₂ ≥ 180<br>
+                • 4X₂ ≥ 120<br>
+                • X₁, X₂ ≥ 0
+            </div>
+        </div>
+        
+        <div style="margin-top: 15px; text-align: center;">
+            <strong>Carilah harga X₁ dan X₂?</strong>
+        </div>
+    </div>
+
+    <h2>JAWABAN</h2>
+    
+    <p>Pada kasus ini kita akan menggunakan metode simplex M (BIG – M), hal ini dikarenakan pada kasus ini pertidaksamaan pembatasnya menggunakan ≥ (lebih dari sama dengan).</p>
+
+    <div class="step">
+        <strong>Persamaan Tujuan:</strong><br>
+        Z - 6X₁ - 7,5X₂ - 0S₁ - 0S₂ - 0S₃ = 0 Baris 0
+    </div>
+
+    <div class="step">
+        <strong>Persamaan Kendala:</strong><br>
+        • 7X₁ + 3X₂ - S₁ + A₁ = 210 Baris 1<br>
+        • 6X₁ + 12X₂ - S₂ + A₂ = 180 Baris 2<br>
+        • 4X₂ - S₃ + A₃ = 120 Baris 3
+    </div>
+
+    <p>Bagi kendala pertidaksamaan jenis ≤, maka <em>variabel slack</em> ditambahkan untuk menghabiskan sumber daya yang digunakan dalam kendala. Cara ini tidak dapat diterapkan pada kendala pertidaksamaan jenis ≥ dan kendala persamaan (=) persamaan diatas diperoleh karena tanda ≥ harus mengurangi variable surplus.</p>
+
+    <p>Untuk mengarahkan artifisial variable menjadi nol, suatu biaya yang besar ditempatkan pada A₁, A₂, dan A₃ sehingga fungsi tujuannya menjadi:</p>
+
+    <div class="math-equation">
+        <strong>Z = 6X₁ + 7,5X₂ + 0S₁ + 0S₂ + 0S₃ + MA₁ + MA₂ + MA₃</strong>
+    </div>
+
+    <h3>Tabel Simplex Awal</h3>
+    
+    <table>
+        <tr>
+            <th class="basis-col">Basis</th>
+            <th>X₁</th>
+            <th>X₂</th>
+            <th>S₁</th>
+            <th>S₂</th>
+            <th>S₃</th>
+            <th>A₁</th>
+            <th>A₂</th>
+            <th>A₃</th>
+            <th>NK</th>
+            <th>RASIO</th>
+        </tr>
+        <tr>
+            <td class="basis-col">Z</td>
+            <td>13M-6</td>
+            <td>19M-7.5</td>
+            <td>-M</td>
+            <td>-M</td>
+            <td>-M</td>
+            <td>0</td>
+            <td>0</td>
+            <td>0</td>
+            <td>510M</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td class="basis-col">A₁</td>
+            <td>7</td>
+            <td>3</td>
+            <td>-1</td>
+            <td>0</td>
+            <td>0</td>
+            <td>1</td>
+            <td>0</td>
+            <td>0</td>
+            <td>210</td>
+            <td>210÷3=70</td>
+        </tr>
+        <tr>
+            <td class="basis-col">A₂</td>
+            <td>6</td>
+            <td>12</td>
+            <td>0</td>
+            <td>-1</td>
+            <td>0</td>
+            <td>0</td>
+            <td>1</td>
+            <td>0</td>
+            <td>180</td>
+            <td>180÷12=15</td>
+        </tr>
+        <tr>
+            <td class="basis-col">A₃</td>
+            <td>0</td>
+            <td>4</td>
+            <td>0</td>
+            <td>0</td>
+            <td>-1</td>
+            <td>0</td>
+            <td>0</td>
+            <td>1</td>
+            <td>120</td>
+            <td>120÷4=30</td>
+        </tr>
+    </table>
+
+    <p>Dari tabel diatas kita ketahui bahwa semua BFS belum optimal. Hal ini dikarenakan seluruh NBV masih mempunyai koefisien yang berharga positif. Oleh karena itu untuk x₂ terpilih sebagai entry variable karena x₂ memiliki nilai koefisien positif yang paling besar, dan A₃ menjadi Leaving Variable. Dan yang akan menjadi pivot adalah baris 2 karena memiliki rasio paling kecil.</p>
+
+    <div class="page-break"></div><br>
+
+    <div class="student-info">
+        <div class="student-left">
+            <strong>Nama:</strong> Arif Frima Ari Suwadji<br>
+            <strong>NIM:</strong> 221011700443
+        </div>
+        <div class="student-center">
+            <strong>Matkul:</strong> Manajemen Sains
+        </div>
+    </div>
+    <h3>Langkah-langkah ERO Iterasi Pertama:</h3>
+
+    <div class="step">
+        <strong>ERO 1:</strong> Menjadikan nilai koefisien x₂ berharga 1 pada baris 2<br>
+        <span class="fraction">½</span> x₁ + x₂ - <span class="fraction">¹⁄₁₂</span> S₂ + <span class="fraction">¹⁄₁₂</span> A₂ = 15
+    </div>
+
+    <div class="step">
+        <strong>ERO 2:</strong> Menjadikan nilai koefisien x₂ berharga 0 pada baris 0<br>
+        Z = <span class="fraction">⁹⁄₄</span> x₁ + 0S₁ + <span class="fraction">¹⁵⁄₂₄</span> S₂ + 0S₃ + MA₁ + [ M - <span class="fraction">¹⁵⁄₂₄</span>]A₂ + MA₃ + 112,5
+    </div>
+
+    <div class="step">
+        <strong>ERO 3:</strong> Menjadikan nilai koefisien x₂ berharga 0 pada baris 1<br>
+        <span class="fraction">¹¹⁄₂</span> x₁ + <span class="fraction">¼</span> S₁ + A₁ - <span class="fraction">¹⁄₄</span> A₂= 165
+    </div>
+
+    <div class="step">
+        <strong>ERO 4:</strong> Menjadikan nilai koefisien x₂ berharga 0 pada baris 3<br>
+        -2x₁ + <span class="fraction">¹⁄₃</span> S₁ - S₃ - <span class="fraction">¹⁄₃</span> A₂ + A₃ = 60
+    </div>
+
+    <h3>Tabel Iterasi Pertama</h3>
+    
+    <table>
+        <tr>
+            <th class="basis-col">Basis</th>
+            <th>X₁</th>
+            <th>X₂</th>
+            <th>S₁</th>
+            <th>S₂</th>
+            <th>S₃</th>
+            <th>A₁</th>
+            <th>A₂</th>
+            <th>A₃</th>
+            <th>NK</th>
+            <th>RASIO</th>
+        </tr>
+        <tr>
+            <td class="basis-col">Z</td>
+            <td><span class="fraction">¹¹⁄₄</span>M-6</td>
+            <td>0</td>
+            <td>0</td>
+            <td><span class="fraction">⁷⁄₁₂</span> -<span class="fraction">¹⁵⁄₂₄</span></td>
+            <td>-M</td>
+            <td>0</td>
+            <td>-<span class="fraction">¹⁄₂₄</span> - M</td>
+            <td>0</td>
+            <td>225M - 112.5</td>
+            <td>*</td>
+        </tr>
+        <tr>
+            <td class="basis-col">A₁</td>
+            <td><span class="fraction">¹¹⁄₂</span></td>
+            <td>0</td>
+            <td>0</td>
+            <td><span class="fraction">⁷⁄₄</span></td>
+            <td>0</td>
+            <td>1</td>
+            <td>-<span class="fraction">¹⁄₄</span></td>
+            <td>0</td>
+            <td>165</td>
+            <td>165÷5,5=30</td>
+        </tr>
+        <tr>
+            <td class="basis-col">A₃</td>
+            <td>-2</td>
+            <td>0</td>
+            <td>0</td>
+            <td><span class="fraction">¹⁄₃</span></td>
+            <td>-1</td>
+            <td>0</td>
+            <td>-<span class="fraction">¹⁄₃</span></td>
+            <td>1</td>
+            <td>60</td>
+            <td>*</td>
+        </tr>
+        <tr>
+            <td class="basis-col">X₂</td>
+            <td><span class="fraction">½</span></td>
+            <td>1</td>
+            <td>0</td>
+            <td>-<span class="fraction">¹⁄₁₂</span></td>
+            <td>0</td>
+            <td>0</td>
+            <td><span class="fraction">¹⁄₁₂</span></td>
+            <td>0</td>
+            <td>15</td>
+            <td>15÷0,5=30</td>
+        </tr>
+    </table>
+
+    <p>Pada fungsi tujuan masih terdapat variable dengan nilai koefisien positif, oleh karena itu lakukan iterasi kedua.</p>
+
+    <h3>Langkah-langkah ERO Iterasi Kedua:</h3>
+
+    <div class="step">
+        <strong>ERO 1:</strong> Menjadikan nilai koefisien x₁ berharga 1 pada baris 1<br>
+        x₁ + <span class="fraction">²⁄₂₂</span> S₂ + <span class="fraction">²⁄₁₁</span>A₁ - <span class="fraction">¹⁄₂₂</span> A₂ = 30
+    </div>
+
+    <div class="step">
+        <strong>ERO 2:</strong> Menjadikan nilai koefisien x₁ berharga 0 pada baris 0<br>
+        Z = 0S₁ + 0,725 S₂ + 0S₃ + MA₁ -0,4A₁ + [ M – 0,725]A₂ + MA₃ + 180
+    </div>
+
+    <div class="step">
+        <strong>ERO 3:</strong> Menjadikan nilai koefisien x₁ berharga 0 pada baris 2<br>
+        0,5 A₂ = 0
+    </div>
+
+    <div class="step">
+        <strong>ERO 4:</strong> Menjadikan nilai koefisien x₁ berharga 0 pada baris 3<br>
+        0,39 S₂ - S₃ +0,36A₁ + 0,21 A₂ + A₃ = 120
+    </div>
+
+    <h3>Tabel Iterasi Kedua</h3>
+    
+    <table>
+        <tr>
+            <th class="basis-col">Basis</th>
+            <th>X₁</th>
+            <th>X₂</th>
+            <th>S₁</th>
+            <th>S₂</th>
+            <th>S₃</th>
+            <th>A₁</th>
+            <th>A₂</th>
+            <th>A₃</th>
+            <th>NK</th>
+        </tr>
+        <tr>
+            <td class="basis-col">Z</td>
+            <td>0</td>
+            <td>0</td>
+            <td>0</td>
+            <td>-0,725</td>
+            <td>0</td>
+            <td>-M+0,4</td>
+            <td>-<span class="fraction">½</span>M+0,725</td>
+            <td>M</td>
+            <td>-180</td>
+        </tr>
+        <tr>
+            <td class="basis-col">X₁</td>
+            <td>1</td>
+            <td>0</td>
+            <td>0</td>
+            <td><span class="fraction">⁷⁄₂₂</span></td>
+            <td>0</td>
+            <td><span class="fraction">²⁄₁₁</span></td>
+            <td>-<span class="fraction">¹⁄₂²</span></td>
+            <td>0</td>
+            <td>30</td>
+        </tr>
+        <tr>
+            <td class="basis-col">A₃</td>
+            <td>0</td>
+            <td>0</td>
+            <td>0</td>
+            <td>0</td>
+            <td>0</td>
+            <td>0</td>
+            <td>½</td>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <td class="basis-col">X₂</td>
+            <td>0</td>
+            <td>0</td>
+            <td>0</td>
+            <td>0,39</td>
+            <td>-1</td>
+            <td>0,36</td>
+            <td>0,21</td>
+            <td>1</td>
+            <td>120</td>
+        </tr>
+    </table>
+
+    <div class="solution-box">
+        <h3>SOLUSI OPTIMAL</h3>
+        <p>Iterasi kedua adalah <strong>optimum</strong> karena koefisien pada persamaan Z semuanya non positif.</p>
+        <div style="text-align: center; font-size: 14pt; margin-top: 15px;">
+            <strong>X₁ = 30, X₂ = 120 dan Z = -180</strong>
+        </div>
+    </div>
+
+    <div class="page-break"></div><br>
+    <div class="student-info">
+        <div class="student-left">
+            <strong>Nama:</strong> Arif Frima Ari Suwadji<br>
+            <strong>NIM:</strong> 221011700443
+        </div>
+        <div class="student-center">
+            <strong>Matkul:</strong> Manajemen Sains
+        </div>
+    </div>
+    <h2>2. Soal Program Linear Kedua</h2>
+    
+    <div class="problem-statement">
+        <p><strong>PT Unilever bermaksud membuat 2 jenis sabun, yakni sabun bubuk dan sabun batang.</strong> Untuk itu dibutuhkan 2 macam zat kimia, yakni A dan B. Jumlah zat kimia yang tersedia adalah A=200kg dan B=360kg.</p>
+        
+        <p>Untuk membuat 1Kg sabun bubuk diperlukan 2 Kg A dan 6 Kg B. Untuk membuat 1 Kg sabun batang diperlukan 5 Kg A dan 3 Kg B. Bila keuntungan yang akan diperoleh setiap membuat 1Kg sabun bubuk = $3 sedangkan setiap 1 Kg sabun batang = $2.</p>
+        
+        <div style="text-align: center; margin-top: 15px;">
+            <strong>Berapa Kg jumlah sabun bubuk dan sabun batang yang sebaiknya dibuat?</strong>
+        </div>
+    </div>
+
+    <h2>JAWABAN</h2>
+    
+    <h3>Pemodelan matematika:</h3>
+    
+    <div class="math-equation">
+        <strong>Maksimumkan:</strong> Z = 3X₁ + 2X₂
+    </div>
+    
+    <div class="step">
+        <strong>Pembatas:</strong><br>
+        • 2X₁ + 5X₂ = 200<br>
+        • 6X₁ + 3X₂ = 360
+    </div>
+
+    <div class="step">
+        <strong>Persamaan Tujuan:</strong> Z - 3X₁ - 2X₂ = 0 Baris 0<br>
+        <strong>Persamaan Kendala:</strong><br>
+        • 2X₁ + 5X₂ + A₁ = 200 Baris 1<br>
+        • 6X₁ + 3X₂ + A₂ = 360 Baris 2
+    </div>
+
+    <p>Untuk mengarahkan artifisial variable menjadi nol, suatu biaya yang besar ditempatkan pada A₁, A₂, dan A₃ sehingga fungsi tujuannya menjadi:</p>
+
+    <div class="math-equation">
+        <strong>Z = 3X₁ - 2X₂ + MA₁ + MA₂</strong>
+    </div>
+
+    <h3>Tabel Simplex Awal Soal 2</h3>
+    
+    <table>
+        <tr>
+            <th class="basis-col">Basis</th>
+            <th>X₁</th>
+            <th>X₂</th>
+            <th>A₁</th>
+            <th>A₂</th>
+            <th>NK</th>
+            <th>Rasio</th>
+        </tr>
+        <tr>
+            <td class="basis-col">Z</td>
+            <td>8M-3</td>
+            <td>8M+2</td>
+            <td>0</td>
+            <td>0</td>
+            <td>560M</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td class="basis-col">A₁</td>
+            <td>2</td>
+            <td>5</td>
+            <td>1</td>
+            <td>0</td>
+            <td>200</td>
+            <td>200÷5=40</td>
+        </tr>
+        <tr>
+            <td class="basis-col">A₂</td>
+            <td>6</td>
+            <td>3</td>
+            <td>0</td>
+            <td>1</td>
+            <td>360</td>
+            <td>360÷3=120</td>
+        </tr>
+    </table>
+
+    <p>Dari tabel diatas kita ketahui bahwa semua BFS belum optimal. Hal ini dikarenakan belum seluruhnya NBV mempunyai koefisien yang berharga positif. Oleh karena itu untuk x₂ terpilih sebagai entry variable karena x₂ memiliki nilai koefisien negatif, dan A₁ menjadi Leaving Variable. Dan yang akan menjadi pivot adalah baris 1 karena memiliki rasio paling kecil.</p>
+
+    <h3>Langkah-langkah ERO Iterasi Pertama:</h3>
+
+    <div class="step">
+        <strong>ERO 1:</strong> Menjadikan nilai koefisien x₂ berharga 1 pada baris 1<br>
+        0,4X₁ + X₂ + 0,2A₁ = 40
+    </div>
+
+    <div class="step">
+        <strong>ERO 2:</strong> Menjadikan nilai koefisien x₂ berharga 0 pada baris 0<br>
+        Z = 3,8X₁ + [M-0,4]A₁ + MA₂ - 80
+    </div>
+
+    <div class="step">
+        <strong>ERO 3:</strong> Menjadikan nilai koefisien x₂ berharga 0 pada baris 2<br>
+        4,8X₁ - 0,6A₁ + A₂ = 240
+    </div><br><br><br>
+    <div class="student-info">
+        <div class="student-left">
+            <strong>Nama:</strong> Arif Frima Ari Suwadji<br>
+            <strong>NIM:</strong> 221011700443
+        </div>
+        <div class="student-center">
+            <strong>Matkul:</strong> Manajemen Sains
+        </div>
+    </div>
+    <h3>Konversi bentuk standard iterasi pertama:</h3>
+    
+    <div class="step">
+        Z = 3,8X₁ + [M-0,4]A₁ + MA₂ - 80<br>
+        0,4X₁ + X₂ + 0,2A₁ = 40<br>
+        4,8X₁ - 0,6A₁ + A₂ = 240
+    </div>
+
+    <h3>Tabel Iterasi Pertama Soal 2</h3>
+    
+    <table>
+        <tr>
+            <th class="basis-col">Basis</th>
+            <th>X₁</th>
+            <th>X₂</th>
+            <th>A₁</th>
+            <th>A₂</th>
+            <th>NK</th>
+            <th>Rasio</th>
+        </tr>
+        <tr>
+            <td class="basis-col">Z</td>
+            <td>4,8M-3,8</td>
+            <td>0</td>
+            <td>0,4-0,4M</td>
+            <td>0</td>
+            <td>240M+80</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td class="basis-col">X₂</td>
+            <td>0,4</td>
+            <td>1</td>
+            <td>0,2</td>
+            <td>0</td>
+            <td>40</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td class="basis-col">A₂</td>
+            <td>4,8</td>
+            <td>0</td>
+            <td>0,6</td>
+            <td>1</td>
+            <td>240</td>
+            <td>-</td>
+        </tr>
+    </table>
+
+    <div class="solution-box">
+        <h3>SOLUSI OPTIMAL SOAL 2</h3>
+        <p>Iterasi pertama adalah <strong>optimum</strong> karena koefisien pada persamaan Z semuanya positif.</p>
+        <div style="text-align: center; font-size: 14pt; margin-top: 15px;">
+            <strong>X₁ = 40, X₂ = 240 dan Z = 240M+80</strong>
+        </div>
+        <p style="margin-top: 15px;">Artinya PT Unilever sebaiknya memproduksi <strong>40 kg sabun bubuk</strong> dan <strong>240 kg sabun batang</strong> untuk memperoleh keuntungan maksimal.</p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ringkasan Model Transportasi dan North West Corner</title>
+    <style>
+        .header-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 30px;
+            padding: 20px;
+            background-color: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-radius: 8px;
+        }
+        .student-info {
+            text-align: left;
+        }
+        .course-info {
+            text-align: center;
+            flex-grow: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .student-info p, .course-info p {
+            margin: 5px 0;
+            font-size: 14px;
+            color: #495057;
+        }
+        .course-info p {
+            font-size: 16px;
+            
+            color: #2c3e50;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #fff;
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #34495e;
+            border-left: 4px solid #3498db;
+            padding-left: 15px;
+            margin-top: 30px;
+            margin-bottom: 20px;
+        }
+        h3 {
+            color: #2c3e50;
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+        h4 {
+            color: #34495e;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+        p {
+            text-align: justify;
+            margin-bottom: 15px;
+        }
+        ul, ol {
+            margin-bottom: 15px;
+            padding-left: 25px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .formula {
+            background-color: #f8f9fa;
+            border: 1px solid #e9ecef;
+            border-radius: 5px;
+            padding: 15px;
+            margin: 15px 0;
+            font-family: 'Courier New', monospace;
+            font-weight: bold;
+            text-align: center;
+        }
+        .table-container {
+            margin: 20px 0;
+            overflow-x: auto;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+        th {
+            background-color: #3498db;
+            color: white;
+            font-weight: bold;
+        }
+        tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        .highlight {
+            background-color: #fff3cd;
+            border: 1px solid #ffeaa7;
+            border-radius: 5px;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        .advantages {
+            background-color: #d4edda;
+            border: 1px solid #c3e6cb;
+            border-radius: 5px;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        .disadvantages {
+            background-color: #f8d7da;
+            border: 1px solid #f5c6cb;
+            border-radius: 5px;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        .step {
+            background-color: #e3f2fd;
+            border: 1px solid #bbdefb;
+            border-radius: 5px;
+            padding: 10px;
+            margin: 10px 0;
+        }
+        @media print {
+            body {
+                max-width: none;
+                margin: 0;
+                padding: 15px;
+            }
+            .header-info {
+                margin-bottom: 20px;
+            }
+            h1 {
+                page-break-after: avoid;
+            }
+            h2, h3 {
+                page-break-after: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header-info">
+        <div class="student-info">
+            <p><strong>Nama:</strong> Arif Frima Ari Suwadji</p>
+            <p><strong>NIM:</strong> 221011700443</p>
+        </div>
+        <div class="course-info">
+            <p><strong>Matkul:</strong> Manajemen Bisnis</p>
+        </div>
+    </div>
+    
+    <h1>Ringkasan Model Transportasi dan Model North West Corner</h1>
+
+    <h2>Model Transportasi dalam Manajemen Sains</h2>
+
+    <h3>Definisi</h3>
+    <p>Model transportasi adalah salah satu model dalam riset operasi yang digunakan untuk menentukan rencana transportasi komoditas dari sumber (supply) ke tujuan (demand) dengan biaya minimum. Model ini merupakan kasus khusus dari program linear yang memiliki struktur khusus.</p>
+
+    <h3>Karakteristik Model Transportasi</h3>
+    <ul>
+        <li><strong>Tujuan:</strong> Meminimalkan total biaya transportasi</li>
+        <li><strong>Kendala:</strong>
+            <ul>
+                <li>Kapasitas supply dari setiap sumber</li>
+                <li>Kebutuhan demand di setiap tujuan</li>
+                <li>Non-negativitas variabel keputusan</li>
+            </ul>
+        </li>
+        <li><strong>Variabel Keputusan:</strong> Jumlah unit yang dikirim dari sumber i ke tujuan j (x<sub>ij</sub>)</li>
+    </ul>
+
+    <h3>Asumsi Model Transportasi</h3>
+    <ol>
+        <li>Total supply sama dengan total demand (balanced transportation problem)</li>
+        <li>Biaya transportasi per unit konstan</li>
+        <li>Hanya ada satu jenis komoditas</li>
+        <li>Biaya transportasi tidak tergantung pada jumlah yang dikirim</li>
+    </ol>
+
+    <h3>Formulasi Matematis</h3>
+    
+    <div class="formula">
+        <strong>Fungsi Tujuan:</strong><br>
+        Minimize Z = ΣΣ c<sub>ij</sub> × x<sub>ij</sub>
+    </div>
+
+    <div class="formula">
+        <strong>Kendala Supply:</strong><br>
+        Σ x<sub>ij</sub> = S<sub>i</sub> (untuk semua i)
+    </div>
+
+    <div class="formula">
+        <strong>Kendala Demand:</strong><br>
+        Σ x<sub>ij</sub> = D<sub>j</sub> (untuk semua j)
+    </div>
+
+    <div class="formula">
+        <strong>Non-negativitas:</strong><br>
+        x<sub>ij</sub> ≥ 0 (untuk semua i,j)
+    </div>
+
+    <div class="highlight">
+        <strong>Keterangan:</strong>
+        <ul>
+            <li>c<sub>ij</sub> = biaya transportasi per unit dari sumber i ke tujuan j</li>
+            <li>x<sub>ij</sub> = jumlah unit yang dikirim dari sumber i ke tujuan j</li>
+            <li>S<sub>i</sub> = kapasitas supply di sumber i</li>
+            <li>D<sub>j</sub> = kebutuhan demand di tujuan j</li>
+        </ul>
+    </div>
+
+    <h2>Model North West Corner (NWC)</h2>
+
+    <h3>Definisi</h3>
+    <p>North West Corner adalah salah satu metode untuk mencari solusi awal (initial basic feasible solution) dalam masalah transportasi. Metode ini dinamakan demikian karena selalu dimulai dari sel pojok kiri atas (northwest) pada tabel transportasi.</p>
+
+    <h3>Langkah-langkah Metode North West Corner</h3>
+
+    <h4>Langkah 1: Persiapan</h4>
+    <div class="step">
+        <ul>
+            <li>Buat tabel transportasi dengan baris sebagai sumber dan kolom sebagai tujuan</li>
+            <li>Masukkan nilai supply dan demand</li>
+            <li>Mulai dari sel pojok kiri atas (sel [1,1])</li>
+        </ul>
+    </div>
+
+    <h4>Langkah 2: Alokasi</h4>
+    <div class="step">
+        <ol>
+            <li>Pilih sel di pojok kiri atas yang belum teralokasi</li>
+            <li>Alokasikan sebanyak mungkin ke sel tersebut dengan batasan:
+                <ul>
+                    <li>Tidak melebihi supply yang tersedia</li>
+                    <li>Tidak melebihi demand yang dibutuhkan</li>
+                </ul>
+            </li>
+            <li>Nilai alokasi = min(supply tersisa, demand tersisa)</li>
+        </ol>
+    </div>
+
+    <h4>Langkah 3: Update</h4>
+    <div class="step">
+        <ul>
+            <li>Kurangi supply dan demand sesuai dengan alokasi</li>
+            <li>Jika supply habis, pindah ke baris berikutnya</li>
+            <li>Jika demand terpenuhi, pindah ke kolom berikutnya</li>
+            <li>Jika keduanya habis/terpenuhi, pindah diagonal ke sel berikutnya</li>
+        </ul>
+    </div>
+
+    <h4>Langkah 4: Iterasi</h4>
+    <div class="step">
+        <ul>
+            <li>Ulangi langkah 2-3 sampai semua supply dan demand teralokasi</li>
+            <li>Proses berakhir ketika mencapai sel pojok kanan bawah</li>
+        </ul>
+    </div>
+
+    <h3>Contoh Penerapan NWC</h3>
+
+    <h4>Tabel Awal:</h4>
+    <div class="table-container">
+        <table>
+            <tr>
+                <th></th>
+                <th>D1</th>
+                <th>D2</th>
+                <th>D3</th>
+                <th>Supply</th>
+            </tr>
+            <tr>
+                <td><strong>S1</strong></td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>20</td>
+            </tr>
+            <tr>
+                <td><strong>S2</strong></td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>30</td>
+            </tr>
+            <tr>
+                <td><strong>S3</strong></td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>25</td>
+            </tr>
+            <tr>
+                <td><strong>Demand</strong></td>
+                <td>15</td>
+                <td>35</td>
+                <td>25</td>
+                <td>75</td>
+            </tr>
+        </table>
+    </div>
+
+    <h4>Hasil Alokasi NWC:</h4>
+    <div class="table-container">
+        <table>
+            <tr>
+                <th></th>
+                <th>D1</th>
+                <th>D2</th>
+                <th>D3</th>
+                <th>Supply</th>
+            </tr>
+            <tr>
+                <td><strong>S1</strong></td>
+                <td style="background-color: #90EE90;">15</td>
+                <td style="background-color: #90EE90;">5</td>
+                <td>-</td>
+                <td>20</td>
+            </tr>
+            <tr>
+                <td><strong>S2</strong></td>
+                <td>-</td>
+                <td style="background-color: #90EE90;">30</td>
+                <td>-</td>
+                <td>30</td>
+            </tr>
+            <tr>
+                <td><strong>S3</strong></td>
+                <td>-</td>
+                <td>-</td>
+                <td style="background-color: #90EE90;">25</td>
+                <td>25</td>
+            </tr>
+            <tr>
+                <td><strong>Demand</strong></td>
+                <td>15</td>
+                <td>35</td>
+                <td>25</td>
+                <td>75</td>
+            </tr>
+        </table>
+    </div>
+
+    <h3>Keunggulan Metode NWC</h3>
+    <div class="advantages">
+        <ul>
+            <li><strong>Sederhana:</strong> Mudah dipahami dan diterapkan</li>
+            <li><strong>Cepat:</strong> Tidak memerlukan perhitungan kompleks</li>
+            <li><strong>Sistematis:</strong> Mengikuti pola yang terstruktur</li>
+            <li><strong>Selalu Feasible:</strong> Menghasilkan solusi awal yang layak</li>
+        </ul>
+    </div>
+
+    <h3>Kelemahan Metode NWC</h3>
+    <div class="disadvantages">
+        <ul>
+            <li><strong>Tidak Optimal:</strong> Tidak mempertimbangkan biaya transportasi</li>
+            <li><strong>Arbitrary:</strong> Hasil tergantung pada urutan baris dan kolom</li>
+            <li><strong>Boros:</strong> Mungkin menghasilkan biaya tinggi</li>
+            <li><strong>Perlu Optimisasi:</strong> Memerlukan metode lanjutan untuk mencapai solusi optimal</li>
+        </ul>
+    </div>
+
+    <h2>Metode Optimisasi Lanjutan</h2>
+    <p>Setelah mendapat solusi awal dari NWC, diperlukan metode optimisasi seperti:</p>
+
+    <h3>1. Metode MODI (Modified Distribution)</h3>
+    <ul>
+        <li>Menggunakan konsep dual variables</li>
+        <li>Menghitung opportunity cost untuk sel kosong</li>
+        <li>Melakukan iterasi hingga optimal</li>
+    </ul>
+
+    <h3>2. Metode Stepping Stone</h3>
+    <ul>
+        <li>Mencari loop untuk setiap sel kosong</li>
+        <li>Mengevaluasi dampak perpindahan alokasi</li>
+        <li>Memilih perpindahan dengan perbaikan terbesar</li>
+    </ul>
+
+    <h2>Aplikasi dalam Dunia Nyata</h2>
+
+    <h3>Bidang Aplikasi</h3>
+    <ol>
+        <li><strong>Distribusi Produk:</strong> Dari pabrik ke gudang/toko</li>
+        <li><strong>Logistik:</strong> Pengiriman barang antar kota</li>
+        <li><strong>Supply Chain:</strong> Optimisasi rantai pasok</li>
+        <li><strong>Manajemen Inventori:</strong> Redistribusi stok</li>
+        <li><strong>Transportasi Publik:</strong> Perencanaan rute optimal</li>
+    </ol>
+
+    <h3>Manfaat Implementasi</h3>
+    <ul>
+        <li>Pengurangan biaya transportasi</li>
+        <li>Efisiensi operasional</li>
+        <li>Peningkatan service level</li>
+        <li>Optimisasi utilisasi sumber daya</li>
+        <li>Pengambilan keputusan yang lebih baik</li>
+    </ul>
+
+    <h2>Kesimpulan</h2>
+    <p>Model transportasi merupakan alat penting dalam manajemen sains untuk mengoptimalkan biaya distribusi. Metode North West Corner, meskipun sederhana dan tidak optimal, memberikan titik awal yang baik untuk proses optimisasi. Kombinasi NWC dengan metode optimisasi lanjutan dapat menghasilkan solusi yang efisien dan cost-effective untuk berbagai masalah transportasi dan distribusi dalam dunia bisnis.</p>
+    
+    <p>Pemahaman kedua konsep ini penting bagi praktisi manajemen operasi, supply chain, dan logistik untuk membuat keputusan yang lebih informed dan mengoptimalkan kinerja organisasi.</p>
+
+</body>
+</html>

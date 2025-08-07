@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxGraphModel dx="1422" dy="1094" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1600" math="0" shadow="0">
+  <root>
+    <mxCell id="0"/>
+    <mxCell id="1" parent="0"/>
+    
+    <!-- TAHAP 1: PERSIAPAN -->
+    <mxCell id="title1" value="TAHAP 1: PERSIAPAN" style="text;html=1;strokeColor=#b85450;fillColor=#f8cecc;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontStyle=1;fontSize=16;" vertex="1" parent="1">
+      <mxGeometry x="450" y="40" width="200" height="40" as="geometry"/>
+    </mxCell>
+    
+    <!-- Tentukan Masalah -->
+    <mxCell id="2" value="Tentukan Masalah" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="100" y="120" width="120" height="60" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="q1" value="&quot;Apa yang ingin&#10;diputuskan?&quot;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;fontStyle=2;" vertex="1" parent="1">
+      <mxGeometry x="100" y="190" width="120" height="40" as="geometry"/>
+    </mxCell>
+    
+    <!-- Kumpulkan Data -->
+    <mxCell id="3" value="Kumpulkan Data" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="300" y="120" width="120" height="60" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="q2" value="&quot;Data apa yang&#10;tersedia?&quot;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;fontStyle=2;" vertex="1" parent="1">
+      <mxGeometry x="300" y="190" width="120" height="40" as="geometry"/>
+    </mxCell>
+    
+    <!-- Bersihkan Data -->
+    <mxCell id="4" value="Bersihkan Data" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="500" y="120" width="120" height="60" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="q3" value="&quot;Data sudah benar?&quot;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;fontStyle=2;" vertex="1" parent="1">
+      <mxGeometry x="500" y="190" width="120" height="40" as="geometry"/>
+    </mxCell>
+    
+    <!-- TAHAP 2: ANALISIS -->
+    <mxCell id="title2" value="TAHAP 2: ANALISIS" style="text;html=1;strokeColor=#9673a6;fillColor=#e1d5e7;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontStyle=1;fontSize=16;" vertex="1" parent="1">
+      <mxGeometry x="450" y="280" width="200" height="40" as="geometry"/>
+    </mxCell>
+    
+    <!-- Pilih Teknik -->
+    <mxCell id="5" value="Pilih Teknik" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="100" y="360" width="120" height="60" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="q4" value="&quot;Metode apa yang&#10;cocok?&quot;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f3e2f3;strokeColor=#9673a6;fontSize=10;fontStyle=2;" vertex="1" parent="1">
+      <mxGeometry x="100" y="430" width="120" height="40" as="geometry"/>
+    </mxCell>
+    
+    <!-- Buat Model -->
+    <mxCell id="6" value="Buat Model" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="300" y="360" width="120" height="60" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="q5" value="&quot;Training dengan&#10;data lama&quot;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f3e2f3;strokeColor=#9673a6;fontSize=10;fontStyle=2;" vertex="1" parent="1">
+      <mxGeometry x="300" y="430" width="120" height="40" as="geometry"/>
+    </mxCell>
+    
+    <!-- Test Model -->
+    <mxCell id="7" value="Test Model" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="500" y="360" width="120" height="60" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="q6" value="&quot;Seberapa akurat?&quot;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f3e2f3;strokeColor=#9673a6;fontSize=10;fontStyle=2;" vertex="1" parent="1">
+      <mxGeometry x="500" y="430" width="120" height="40" as="geometry"/>
+    </mxCell>
+    
+    <!-- TAHAP 3: IMPLEMENTASI -->
+    <mxCell id="title3" value="TAHAP 3: IMPLEMENTASI" style="text;html=1;strokeColor=#82b366;fillColor=#d5e8d4;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontStyle=1;fontSize=16;" vertex="1" parent="1">
+      <mxGeometry x="450" y="520" width="200" height="40" as="geometry"/>
+    </mxCell>
+    
+    <!-- Terapkan Model -->
+    <mxCell id="8" value="Terapkan Model" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="100" y="600" width="120" height="60" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="q7" value="&quot;Gunakan untuk&#10;data baru&quot;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f4e8;strokeColor=#82b366;fontSize=10;fontStyle=2;" vertex="1" parent="1">
+      <mxGeometry x="100" y="670" width="120" height="40" as="geometry"/>
+    </mxCell>
+    
+    <!-- Ambil Keputusan -->
+    <mxCell id="9" value="Ambil Keputusan" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="300" y="600" width="120" height="60" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="q8" value="&quot;Keputusan berdasarkan&#10;prediksi&quot;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f4e8;strokeColor=#82b366;fontSize=10;fontStyle=2;" vertex="1" parent="1">
+      <mxGeometry x="300" y="670" width="120" height="40" as="geometry"/>
+    </mxCell>
+    
+    <!-- Monitor Hasil -->
+    <mxCell id="10" value="Monitor Hasil" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="500" y="600" width="120" height="60" as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="q9" value="&quot;Apakah berhasil?&quot;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f4e8;strokeColor=#82b366;fontSize=10;fontStyle=2;" vertex="1" parent="1">
+      <mxGeometry x="500" y="670" width="120" height="40" as="geometry"/>
+    </mxCell>
+    
+    <!-- TAHAP 4: PERBAIKAN -->
+    <mxCell id="title4" value="TAHAP 4: PERBAIKAN" style="text;html=1;strokeColor=#b85450;fillColor=#f8cecc;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontStyle=1;fontSize=16;" vertex="1" parent="1">
+      <mxGeometry x="450" y="760" width="200" height="40" as="geometry"/>
+    </mxCell>
+    
+    <!-- Evaluasi -->
+    <mxCell id="11" value="Evaluasi" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcccc;strokeColor=#b85450;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="200" y="840" width="120" height="60" as="geometry"/>
+    </mxCell>
+    
+    <!-- Perbaiki Model -->
+    <mxCell id="12" value="Perbaiki Model" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcccc;strokeColor=#b85450;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="350" y="840" width="120" height="60" as="geometry"/>
+    </mxCell>
+    
+    <!-- Keputusan Makin Baik -->
+    <mxCell id="13" value="Keputusan&#10;Makin Baik" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcccc;strokeColor=#b85450;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="500" y="840" width="120" height="60" as="geometry"/>
+    </mxCell>
+    
+    <!-- Siklus berulang -->
+    <mxCell id="14" value="Siklus berulang untuk&#10;hasil yang makin akurat" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6e6;strokeColor=#b85450;fontStyle=2;fontSize=11;" vertex="1" parent="1">
+      <mxGeometry x="700" y="840" width="140" height="60" as="geometry"/>
+    </mxCell>
+    
+    <!-- ARROWS TAHAP 1 -->
+    <mxCell id="a1" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;strokeColor=#d79b00;" edge="1" parent="1" source="2" target="3">
+      <mxGeometry width="50" height="50" relative="1" as="geometry">
+        <mxPoint x="240" y="150" as="sourcePoint"/>
+        <mxPoint x="290" y="100" as="targetPoint"/>
+      </mxGeometry>
+    </mxCell>
+    
+    <mxCell id="a2" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;strokeColor=#d79b00;" edge="1" parent="1" source="3" target="4">
+      <mxGeometry width="50" height="50" relative="1" as="geometry">
+        <mxPoint x="440" y="150" as="sourcePoint"/>
+        <mxPoint x="490" y="100" as="targetPoint"/>
+      </mxGeometry>
+    </mxCell>
+    
+    <!-- Arrow to next stage -->
+    <mxCell id="a3" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=3;strokeColor=#666666;" edge="1" parent="1" source="4" target="title2">
+      <mxGeometry width="50" height="50" relative="1" as="geometry">
+        <mxPoint x="560" y="200" as="sourcePoint"/>
+        <mxPoint x="610" y="150" as="targetPoint"/>
+      </mxGeometry>
+    </mxCell>
+    
+    <!-- ARROWS TAHAP 2 -->
+    <mxCell id="a4" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;strokeColor=#9673a6;" edge="1" parent="1" source="5" target="6">
+      <mxGeometry width="50" height="50" relative="1" as="geometry">
+        <mxPoint x="240" y="390" as="sourcePoint"/>
+        <mxPoint x="290" y="340" as="targetPoint"/>
+      </mxGeometry>
+    </mxCell>
+    
+    <mxCell id="a5" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;strokeColor=#9673a6;" edge="1" parent="1" source="6" target="7">
+      <mxGeometry width="50" height="50" relative="1" as="geometry">
+        <mxPoint x="440" y="390" as="sourcePoint"/>
+        <mxPoint x="490" y="340" as="targetPoint"/>
+      </mxGeometry>
+    </mxCell>
+    
+    <!-- Arrow to next stage -->
+    <mxCell id="a6" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=3;strokeColor=#666666;" edge="1" parent="1" source="7" target="title3">
+      <mxGeometry width="50" height="50" relative="1" as="geometry">
+        <mxPoint x="560" y="440" as="sourcePoint"/>
+        <mxPoint x="610" y="390" as="targetPoint"/>
+      </mxGeometry>
+    </mxCell>
+    
+    <!-- ARROWS TAHAP 3 -->
+    <mxCell id="a7" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;strokeColor=#82b366;" edge="1" parent="1" source="8" target="9">
+      <mxGeometry width="50" height="50" relative="1" as="geometry">
+        <mxPoint x="240" y="630" as="sourcePoint"/>
+        <mxPoint x="290" y="580" as="targetPoint"/>
+      </mxGeometry>
+    </mxCell>
+    
+    <mxCell id="a8" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;strokeColor=#82b366;" edge="1" parent="1" source="9" target="10">
+      <mxGeometry width="50" height="50" relative="1" as="geometry">
+        <mxPoint x="440" y="630" as="sourcePoint"/>
+        <mxPoint x="490" y="580" as="targetPoint"/>
+      </mxGeometry>
+    </mxCell>
+    
+    <!-- Arrow to next stage -->
+    <mxCell id="a9" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=3;strokeColor=#666666;" edge="1" parent="1" source="10" target="title4">
+      <mxGeometry width="50" height="50" relative="1" as="geometry">
+        <mxPoint x="560" y="680" as="sourcePoint"/>
+        <mxPoint x="610" y="630" as="targetPoint"/>
+      </mxGeometry>
+    </mxCell>
+    
+    <!-- ARROWS TAHAP 4 -->
+    <mxCell id="a10" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;strokeColor=#b85450;" edge="1" parent="1" source="11" target="12">
+      <mxGeometry width="50" height="50" relative="1" as="geometry">
+        <mxPoint x="340" y="870" as="sourcePoint"/>
+        <mxPoint x="390" y="820" as="targetPoint"/>
+      </mxGeometry>
+    </mxCell>
+    
+    <mxCell id="a11" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;strokeColor=#b85450;" edge="1" parent="1" source="12" target="13">
+      <mxGeometry width="50" height="50" relative="1" as="geometry">
+        <mxPoint x="490" y="870" as="sourcePoint"/>
+        <mxPoint x="540" y="820" as="targetPoint"/>
+      </mxGeometry>
+    </mxCell>
+    
+    <mxCell id="a12" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;strokeColor=#b85450;" edge="1" parent="1" source="13" target="14">
+      <mxGeometry width="50" height="50" relative="1" as="geometry">
+        <mxPoint x="640" y="870" as="sourcePoint"/>
+        <mxPoint x="690" y="820" as="targetPoint"/>
+      </mxGeometry>
+    </mxCell>
+    
+    <!-- FEEDBACK LOOP -->
+    <mxCell id="feedback1" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=3;strokeColor=#ff6600;curved=1;" edge="1" parent="1" source="11" target="5">
+      <mxGeometry width="50" height="50" relative="1" as="geometry">
+        <mxPoint x="150" y="870" as="sourcePoint"/>
+        <mxPoint x="200" y="820" as="targetPoint"/>
+        <Array as="points">
+          <mxPoint x="50" y="870"/>
+          <mxPoint x="50" y="390"/>
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    
+    <mxCell id="feedback_label" value="FEEDBACK LOOP&#10;(Perbaikan Berkelanjutan)" style="text;html=1;strokeColor=#ff6600;fillColor=#ffe6cc;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontStyle=1;fontSize=12;fontColor=#ff6600;" vertex="1" parent="1">
+      <mxGeometry x="20" y="600" width="120" height="60" as="geometry"/>
+    </mxCell>
+    
+    <!-- Connection arrows between questions and actions -->
+    <mxCell id="c1" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeWidth=1;strokeColor=#cccccc;dashed=1;" edge="1" parent="1" source="q1" target="2">
+      <mxGeometry width="50" height="50" relative="1" as="geometry">
+        <mxPoint x="160" y="200" as="sourcePoint"/>
+        <mxPoint x="210" y="150" as="targetPoint"/>
+      </mxGeometry>
+    </mxCell>
+    
+    <mxCell id="c2" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeWidth=1;strokeColor=#cccccc;dashed=1;" edge="1" parent="1" source="q2" target="3">
+      <mxGeometry width="50" height="50" relative="1" as="geometry">
+        <mxPoint x="360" y="200" as="sourcePoint"/>
+        <mxPoint x="410" y="150" as="targetPoint"/>
+      </mxGeometry>
+    </mxCell>
+    
+    <mxCell id="c3" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeWidth=1;strokeColor=#cccccc;dashed=1;" edge="1" parent="1" source="q3" target="4">
+      <mxGeometry width="50" height="50" relative="1" as="geometry">
+        <mxPoint x="560" y="200" as="sourcePoint"/>
+        <mxPoint x="610" y="150" as="targetPoint"/>
+      </mxGeometry>
+    </mxCell>
+    
+    <mxCell id="c4" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeWidth=1;strokeColor=#cccccc;dashed=1;" edge="1" parent="1" source="q4" target="5">
+      <mxGeometry width="50" height="50" relative="1" as="geometry">
+        <mxPoint x="160" y="440" as="sourcePoint"/>
+        <mxPoint x="210" y="390" as="targetPoint"/>
+      </mxGeometry>
+    </mxCell>
+    
+    <mxCell id="c5" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeWidth=1;strokeColor=#cccccc;dashed=1;" edge="1" parent="1" source="q5" target="6">
+      <mxGeometry width="50" height="50" relative="1" as="geometry">
+        <mxPoint x="360" y="440" as="sourcePoint"/>
+        <mxPoint x="410" y="390" as="targetPoint"/>
+      </mxGeometry>
+    </mxCell>
+    
+    <mxCell id="c6" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeWidth=1;strokeColor=#cccccc;dashed=1;" edge="1" parent="1" source="q6" target="7">
+      <mxGeometry width="50" height="50" relative="1" as="geometry">
+        <mxPoint x="560" y="440" as="sourcePoint"/>
+        <mxPoint x="610" y="390" as="targetPoint"/>
+      </mxGeometry>
+    </mxCell>
+    
+    <mxCell id="c7" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeWidth=1;strokeColor=#cccccc;dashed=1;" edge="1" parent="1" source="q7" target="8">
+      <mxGeometry width="50" height="50" relative="1" as="geometry">
+        <mxPoint x="160" y="680" as="sourcePoint"/>
+        <mxPoint x="210" y="630" as="targetPoint"/>
+      </mxGeometry>
+    </mxCell>
+    
+    <mxCell id="c8" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeWidth=1;strokeColor=#cccccc;dashed=1;" edge="1" parent="1" source="q8" target="9">
+      <mxGeometry width="50" height="50" relative="1" as="geometry">
+        <mxPoint x="360" y="680" as="sourcePoint"/>
+        <mxPoint x="410" y="630" as="targetPoint"/>
+      </mxGeometry>
+    </mxCell>
+    
+    <mxCell id="c9" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeWidth=1;strokeColor=#cccccc;dashed=1;" edge="1" parent="1" source="q9" target="10">
+      <mxGeometry width="50" height="50" relative="1" as="geometry">
+        <mxPoint x="560" y="680" as="sourcePoint"/>
+        <mxPoint x="610" y="630" as="targetPoint"/>
+      </mxGeometry>
+    </mxCell>
+    
+  </root>
+</mxGraphModel>

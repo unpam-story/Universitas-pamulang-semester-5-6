@@ -1,0 +1,91 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/20.8.16 Chrome/106.0.5249.199 Electron/21.4.0 Safari/537.36" version="20.8.16" type="device">
+  <diagram name="Page-1" id="UxGR0rV0aN_JyJtRW-9-">
+    <mxGraphModel dx="946" dy="530" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- Utility Computing Center -->
+        <mxCell id="utility" value="Utility Computing&lt;br&gt;VM, DB" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#4CAF50;strokeColor=#4CAF50;fontStyle=1;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="360" y="240" width="160" height="160" as="geometry" />
+        </mxCell>
+        
+        <!-- Admin Section -->
+        <mxCell id="admin_label" value="Admin&lt;br&gt;e-tokoKami&lt;br&gt;Kelola produk" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="120" y="120" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="admin_monitor" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.rect;fillColor=#000000;strokeColor=none;size=30;" vertex="1" parent="1">
+          <mxGeometry x="150" y="200" width="40" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="admin_screen" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.rect;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2" vertex="1" parent="1">
+          <mxGeometry x="210" y="220" width="80" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="admin_base" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="230" y="280" width="40" height="20" as="geometry" />
+        </mxCell>
+        
+        <!-- Developer Section -->
+        <mxCell id="dev_label" value="Developer&lt;br&gt;CI/CD" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="560" y="120" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dev_actor" style="shape=actor;whiteSpace=wrap;html=1;fillColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="600" y="200" width="40" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="dev_screen" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.rect;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2" vertex="1" parent="1">
+          <mxGeometry x="640" y="220" width="80" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- User Web App Section -->
+        <mxCell id="user_label" value="User Web App&lt;br&gt;Customer View" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="80" y="400" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="user_monitor" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.rect;fillColor=#000000;strokeColor=none;size=30;" vertex="1" parent="1">
+          <mxGeometry x="110" y="460" width="40" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="user_screen" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.rect;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2" vertex="1" parent="1">
+          <mxGeometry x="170" y="480" width="80" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="user_base" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="190" y="540" width="40" height="20" as="geometry" />
+        </mxCell>
+        
+        <!-- Mobile Clients -->
+        <mxCell id="mobile1_label" value="Mobile Client" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="560" y="400" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mobile1_actor" style="shape=actor;whiteSpace=wrap;html=1;fillColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="600" y="440" width="40" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="mobile1_screen" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.rect;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2" vertex="1" parent="1">
+          <mxGeometry x="640" y="460" width="60" height="40" as="geometry" />
+        </mxCell>
+        
+        <!-- Connections -->
+        <mxCell id="conn1" style="endArrow=none;html=1;rounded=0;strokeWidth=2;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="utility" target="admin_screen">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="360" y="320" as="sourcePoint" />
+            <mxPoint x="250" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="conn2" style="endArrow=none;html=1;rounded=0;strokeWidth=2;dashed=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="utility" target="dev_screen">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="520" y="320" as="sourcePoint" />
+            <mxPoint x="640" y="245" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="conn3" style="endArrow=none;html=1;rounded=0;strokeWidth=2;dashed=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="utility" target="user_screen">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="380" y="400" as="sourcePoint" />
+            <mxPoint x="210" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="conn4" style="endArrow=none;html=1;rounded=0;strokeWidth=2;dashed=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="utility" target="mobile1_screen">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="440" y="400" as="sourcePoint" />
+            <mxPoint x="640" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

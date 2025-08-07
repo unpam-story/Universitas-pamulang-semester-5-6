@@ -1,0 +1,69 @@
+{
+  "name": "unpam-bike",
+  "version": "1.0.0",
+  "description": "UNPAM Bike - Modern Bike Sharing Application for UNPAM Banten - Built with SolidJS and Capacitor",
+  "type": "module",
+  "author": "UNPAM Banten",
+  "license": "MIT",
+  "keywords": [
+    "bike-sharing",
+    "mobile",
+    "solidjs",
+    "capacitor",
+    "indonesia",
+    "university",
+    "eco-friendly",
+    "islamic"
+  ],
+  "scripts": {
+    "start": "vite",
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "serve": "vite preview",
+    "preview": "vite preview",
+    "cap:sync": "npx cap sync",
+    "cap:android": "npx cap run android",
+    "cap:build": "npm run build && npx cap sync",
+    "cap:open": "npx cap open android",
+    "android:dev": "npm run build && npx cap sync android && npx cap run android",
+    "android:build": "npm run build && npx cap sync android && npx cap build android",
+    "android:release": "npm run build && npx cap sync android && cd android && gradlew.bat assembleRelease",
+    "android:bundle": "npm run build && npx cap sync android && cd android && gradlew.bat bundleRelease",
+    "clean": "if exist dist rmdir /s /q dist && if exist android\\app\\src\\main\\assets\\public rmdir /s /q android\\app\\src\\main\\assets\\public",
+    "clean:android": "cd android && gradlew.bat clean"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vite": "^6.0.0",
+    "vite-plugin-solid": "^2.11.6"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.2.0",
+    "@capacitor/camera": "^7.0.1",
+    "@capacitor/cli": "^7.2.0",
+    "@capacitor/core": "^7.2.0",
+    "@capacitor/filesystem": "^7.1.1",
+    "@capacitor/geolocation": "^7.1.2",
+    "@capacitor/haptics": "^7.0.1",
+    "@capacitor/push-notifications": "^7.0.1",
+    "@capacitor/share": "^7.0.1",
+    "@capacitor/splash-screen": "^7.0.1",
+    "@solid-primitives/storage": "^4.3.2",
+    "@solidjs/router": "^0.15.3",
+    "@tailwindcss/postcss": "^4.1.8",
+    "autoprefixer": "^10.4.21",
+    "lucide-solid": "^0.511.0",
+    "maplibre-gl": "^5.6.0",
+    "postcss": "^8.5.3",
+    "solid-js": "^1.9.5",
+    "tailwindcss": "^4.1.8"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/unpam/unpam-bike"
+  },
+  "bugs": {
+    "url": "https://github.com/unpam/unpam-bike/issues"
+  },
+  "homepage": "https://bike.unpam.ac.id"
+}

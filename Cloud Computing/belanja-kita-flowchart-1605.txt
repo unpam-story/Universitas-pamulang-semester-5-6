@@ -1,0 +1,215 @@
+<mxfile host="app.diagrams.net" modified="2025-04-24T00:00:00.000Z" agent="5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.6998.178 Safari/537.36" etag="flowchart-belanja-kita" version="26.2.2" type="device">
+  <diagram name="BelanjaKita System Flowchart" id="flowchart-system-belanja-kita">
+    <mxGraphModel dx="1092" dy="825" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- Utility Computing Section (Center) -->
+        <mxCell id="utility-computing-section" value="UTILITY COMPUTING&#xa;(VM &amp; DATABASE)" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#4CAF50;strokeColor=#4CAF50;fontColor=#FFFFFF;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="380" y="320" width="320" height="220" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="uc-api-gateway" value="API Gateway" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#81C784;strokeColor=#81C784;fontColor=#FFFFFF;fontStyle=1" vertex="1" parent="utility-computing-section">
+          <mxGeometry y="40" width="320" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="uc-services" value="Microservices" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#A5D6A7;strokeColor=#A5D6A7;fontColor=#000000;" vertex="1" parent="utility-computing-section">
+          <mxGeometry y="70" width="320" height="120" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="uc-service-auth" value="Authentication Service" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;" vertex="1" parent="uc-services">
+          <mxGeometry width="320" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="uc-service-product" value="Product Management Service" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;" vertex="1" parent="uc-services">
+          <mxGeometry y="30" width="320" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="uc-service-order" value="Order Processing Service" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;" vertex="1" parent="uc-services">
+          <mxGeometry y="60" width="320" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="uc-service-payment" value="Payment Service" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;" vertex="1" parent="uc-services">
+          <mxGeometry y="90" width="320" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="uc-database" value="Database (PostgreSQL)" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#66BB6A;strokeColor=#66BB6A;fontColor=#FFFFFF;fontStyle=1" vertex="1" parent="utility-computing-section">
+          <mxGeometry x="110" y="190" width="100" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- Admin Section (Top Left) -->
+        <mxCell id="admin-section" value="ADMIN SECTION&#xa;(e-tokoKami)" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#1565C0;strokeColor=#1565C0;fontColor=#FFFFFF;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="80" y="100" width="210" height="160" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="admin-login" value="Admin Login" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#42A5F5;strokeColor=#42A5F5;" vertex="1" parent="admin-section">
+          <mxGeometry y="40" width="210" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="admin-dashboard" value="Dashboard" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#42A5F5;strokeColor=#42A5F5;" vertex="1" parent="admin-section">
+          <mxGeometry y="70" width="210" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="admin-product-management" value="Product Management" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#42A5F5;strokeColor=#42A5F5;" vertex="1" parent="admin-section">
+          <mxGeometry y="100" width="210" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="admin-order-management" value="Order Management" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#42A5F5;strokeColor=#42A5F5;" vertex="1" parent="admin-section">
+          <mxGeometry y="130" width="210" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- Developer Section (Top Right) -->
+        <mxCell id="developer-section" value="DEVELOPER SECTION&#xa;(CI/CD)" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#6A1B9A;strokeColor=#6A1B9A;fontColor=#FFFFFF;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="790" y="100" width="210" height="160" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="dev-code-repository" value="Code Repository (Git)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#AB47BC;strokeColor=#AB47BC;" vertex="1" parent="developer-section">
+          <mxGeometry y="40" width="210" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="dev-ci-pipeline" value="CI Pipeline (Jenkins)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#AB47BC;strokeColor=#AB47BC;" vertex="1" parent="developer-section">
+          <mxGeometry y="70" width="210" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="dev-deployment" value="Deployment" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#AB47BC;strokeColor=#AB47BC;" vertex="1" parent="developer-section">
+          <mxGeometry y="100" width="210" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="dev-monitoring" value="Monitoring" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#AB47BC;strokeColor=#AB47BC;" vertex="1" parent="developer-section">
+          <mxGeometry y="130" width="210" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- Customer Web Section (Bottom Left) -->
+        <mxCell id="customer-web-section" value="CUSTOMER SECTION&#xa;(Web)" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#F57C00;strokeColor=#F57C00;fontColor=#FFFFFF;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="80" y="600" width="210" height="160" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cust-web-browsing" value="Product Browsing" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFB74D;strokeColor=#FFB74D;" vertex="1" parent="customer-web-section">
+          <mxGeometry y="40" width="210" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cust-web-cart" value="Shopping Cart" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFB74D;strokeColor=#FFB74D;" vertex="1" parent="customer-web-section">
+          <mxGeometry y="70" width="210" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cust-web-checkout" value="Checkout Process" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFB74D;strokeColor=#FFB74D;" vertex="1" parent="customer-web-section">
+          <mxGeometry y="100" width="210" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cust-web-account" value="User Account Management" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFB74D;strokeColor=#FFB74D;" vertex="1" parent="customer-web-section">
+          <mxGeometry y="130" width="210" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- Customer Mobile 1 Section (Bottom Right) -->
+        <mxCell id="customer-mobile1-section" value="CUSTOMER SECTION&#xa;(Mobile 1)" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#C2185B;strokeColor=#C2185B;fontColor=#FFFFFF;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="790" y="600" width="210" height="160" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cust-mob1-browsing" value="Mobile Product Catalog" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F06292;strokeColor=#F06292;" vertex="1" parent="customer-mobile1-section">
+          <mxGeometry y="40" width="210" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cust-mob1-cart" value="Mobile Cart" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F06292;strokeColor=#F06292;" vertex="1" parent="customer-mobile1-section">
+          <mxGeometry y="70" width="210" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cust-mob1-checkout" value="Mobile Checkout" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F06292;strokeColor=#F06292;" vertex="1" parent="customer-mobile1-section">
+          <mxGeometry y="100" width="210" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cust-mob1-account" value="Mobile Account Management" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F06292;strokeColor=#F06292;" vertex="1" parent="customer-mobile1-section">
+          <mxGeometry y="130" width="210" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- Customer Mobile 2 Section (Bottom Middle) -->
+        <mxCell id="customer-mobile2-section" value="CUSTOMER SECTION&#xa;(Mobile 2)" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#0097A7;strokeColor=#0097A7;fontColor=#FFFFFF;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="435" y="600" width="210" height="160" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cust-mob2-browsing" value="Flash Sale Catalog" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4DD0E1;strokeColor=#4DD0E1;" vertex="1" parent="customer-mobile2-section">
+          <mxGeometry y="40" width="210" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cust-mob2-cart" value="Quick Buy" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4DD0E1;strokeColor=#4DD0E1;" vertex="1" parent="customer-mobile2-section">
+          <mxGeometry y="70" width="210" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cust-mob2-checkout" value="Express Checkout" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4DD0E1;strokeColor=#4DD0E1;" vertex="1" parent="customer-mobile2-section">
+          <mxGeometry y="100" width="210" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cust-mob2-notification" value="Push Notifications" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4DD0E1;strokeColor=#4DD0E1;" vertex="1" parent="customer-mobile2-section">
+          <mxGeometry y="130" width="210" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- Connection Arrows from Admin Section to Utility Computing -->
+        <mxCell id="conn-admin-utility" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;dashed=1;" edge="1" parent="1" source="admin-section" target="utility-computing-section">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="500" y="340" as="sourcePoint" />
+            <mxPoint x="550" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Connection Arrows from Developer Section to Utility Computing -->
+        <mxCell id="conn-dev-utility" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;dashed=1;" edge="1" parent="1" source="developer-section" target="utility-computing-section">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="500" y="340" as="sourcePoint" />
+            <mxPoint x="550" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Connection Arrows from Utility Computing to Web Customer Section -->
+        <mxCell id="conn-utility-webcust" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;dashed=1;" edge="1" parent="1" source="utility-computing-section" target="customer-web-section">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="500" y="450" as="sourcePoint" />
+            <mxPoint x="550" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Connection Arrows from Utility Computing to Mobile 1 Customer Section -->
+        <mxCell id="conn-utility-mob1cust" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;dashed=1;" edge="1" parent="1" source="utility-computing-section" target="customer-mobile1-section">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="500" y="450" as="sourcePoint" />
+            <mxPoint x="550" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Connection Arrows from Utility Computing to Mobile 2 Customer Section -->
+        <mxCell id="conn-utility-mob2cust" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;dashed=1;" edge="1" parent="1" source="utility-computing-section" target="customer-mobile2-section">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="500" y="450" as="sourcePoint" />
+            <mxPoint x="550" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Data Flow Labels -->
+        <mxCell id="label-admin-flow" value="Admin Data Flow" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;rotation=-35;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="210" y="270" width="120" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="label-dev-flow" value="Deployment Flow" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;rotation=35;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="660" y="270" width="120" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="label-web-flow" value="Web API Calls" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;rotation=35;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="210" y="510" width="120" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="label-mob1-flow" value="Mobile API Calls" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;rotation=-35;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="660" y="510" width="120" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="label-mob2-flow" value="Mobile API Calls" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="480" y="560" width="120" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- Title -->
+        <mxCell id="title" value="BelanjaKita E-Commerce System" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="300" y="40" width="480" height="30" as="geometry" />
+        </mxCell>
+        
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

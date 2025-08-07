@@ -1,0 +1,42 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/27.0.2 Chrome/134.0.6998.205 Electron/35.3.0 Safari/537.36" version="27.0.2">
+  <diagram name="4 Teknik Data Mining" id="seWVP4lp_ZZKlafnfbsa">
+    <mxGraphModel dx="1090" dy="825" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ufguXLOb1FbHkTjpwY6o-1" value="4 TEKNIK DATA MINING" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="300" y="30" width="460" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ufguXLOb1FbHkTjpwY6o-2" value="1. KLASIFIKASI&lt;br&gt;(Mengelompokkan)" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;fillColor=#D5E8D4;strokeColor=#82B366;" vertex="1" parent="1">
+          <mxGeometry x="30" y="150" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ufguXLOb1FbHkTjpwY6o-6" value="2. PREDIKSI&lt;br&gt;(Meramal)" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;fillColor=#D5E8D4;strokeColor=#82B366;" vertex="1" parent="1">
+          <mxGeometry x="270" y="150" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ufguXLOb1FbHkTjpwY6o-10" value="3. CLUSTERING&lt;br&gt;(Pengelompokan)" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;fillColor=#D5E8D4;strokeColor=#82B366;" vertex="1" parent="1">
+          <mxGeometry x="510" y="150" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ufguXLOb1FbHkTjpwY6o-14" value="4. ASOSIASI&lt;br&gt;(Hubungan)" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;fillColor=#D5E8D4;strokeColor=#82B366;" vertex="1" parent="1">
+          <mxGeometry x="750" y="150" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ufguXLOb1FbHkTjpwY6o-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="ufguXLOb1FbHkTjpwY6o-1" target="ufguXLOb1FbHkTjpwY6o-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="70" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="130" y="60" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ufguXLOb1FbHkTjpwY6o-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.154;exitY=1.033;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitPerimeter=0;" edge="1" parent="1" source="ufguXLOb1FbHkTjpwY6o-1" target="ufguXLOb1FbHkTjpwY6o-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ufguXLOb1FbHkTjpwY6o-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.672;exitY=1.017;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitPerimeter=0;" edge="1" parent="1" source="ufguXLOb1FbHkTjpwY6o-1" target="ufguXLOb1FbHkTjpwY6o-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ufguXLOb1FbHkTjpwY6o-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="ufguXLOb1FbHkTjpwY6o-1" target="ufguXLOb1FbHkTjpwY6o-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
